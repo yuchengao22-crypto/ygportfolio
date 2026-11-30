@@ -47,7 +47,7 @@ const I18N = {
 
     "skills.title": "Skills",
     "skills.biz": "Business & Strategy", "skills.bizList": "Competitor analysis · Consumer insight · Market research · Strategic report writing · Brand positioning · Event planning & delivery · Business negotiation · Budget control · Cross-team coordination",
-    "skills.data": "Data tools & models", "skills.dataList": "Excel (PivotTables / Lookup) · Power BI · Tableau · SQL · ChatGPT / Claude",
+    "skills.data": "Data tools & models", "skills.dataList": "Vibe coding · Excel (PivotTables / Lookup) · Power BI · Tableau · SQL · ChatGPT / Claude",
     "skills.design": "Design & presentation", "skills.designList": "PowerPoint · Adobe Photoshop · Canva",
     "skills.lang": "Languages", "skills.langList": "English (fluent, written & spoken) · Chinese (native)",
     "skills.recognition": "Recommendation & Certificates",
@@ -107,7 +107,7 @@ const I18N = {
 
     "skills.title": "技能",
     "skills.biz": "业务与战略", "skills.bizList": "竞品分析 · 消费者洞察 · 市场调研 · 战略报告撰写 · 品牌定位 · 活动策划与落地 · 商务谈判 · 预算管控 · 跨部门协调",
-    "skills.data": "数据工具及模型", "skills.dataList": "Excel（数据透视 / Lookup）· Power BI · Tableau · SQL · ChatGPT / Claude",
+    "skills.data": "数据工具及模型", "skills.dataList": "Vibe coding · Excel（数据透视 / Lookup）· Power BI · Tableau · SQL · ChatGPT / Claude",
     "skills.design": "设计与演示", "skills.designList": "PowerPoint · Adobe Photoshop · 可画 Canva",
     "skills.lang": "语言", "skills.langList": "英语（书面与口语流利）· 中文（母语）",
     "skills.recognition": "推荐与证书",

@@ -45,7 +45,7 @@ EXPERIENCE:
 
 EDUCATION: BA Fashion Marketing & Content Creation (时尚营销与内容创作本科), University of the Arts London (伦敦艺术大学), Sep 2024 – Jun 2027. Core modules: Brand Marketing, International Marketing Strategy, Digital Marketing and Content Creation, Consumer Behaviour and Data Analytics, Industry Transformation and Future Trends. Live projects on Loewe, Clarins, On and Fenty Beauty (brand diagnostics, strategy, marketing plans, data analysis).
 
-SKILLS: Core (competitor analysis, consumer insight, market research, strategic report writing, brand positioning, event planning & delivery, business negotiation, budget control, cross-team coordination); Data & tools (Excel incl. PivotTables / Lookup, Power BI, Tableau, SQL, PowerPoint, Photoshop, Canva, ChatGPT / Claude); Languages (English fluent written & spoken, Chinese native).
+SKILLS: Core (competitor analysis, consumer insight, market research, strategic report writing, brand positioning, event planning & delivery, business negotiation, budget control, cross-team coordination); Data & tools (vibe coding — building web pages and tools with AI coding assistants, e.g. this bilingual portfolio site and its assistant; Excel incl. PivotTables / Lookup, Power BI, Tableau, SQL, PowerPoint, Photoshop, Canva, ChatGPT / Claude); Languages (English fluent written & spoken, Chinese native).
 
 RECOGNITION: Recommendation letter from the Landor (WPP) China GM; internship certificate from Nanjing Dahui Group; Google Analytics Certification; Adobe Photoshop Visual Design Certification.
 

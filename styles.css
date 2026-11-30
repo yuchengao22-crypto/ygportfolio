@@ -396,7 +396,7 @@ html[lang="zh"] .statement__line .serif{ font-style: normal; }
 
 /* marquee */
 .marquee{ overflow: hidden; margin-top: clamp(3rem, 6vw, 5rem); border-block: 1px solid var(--line); padding-block: 1rem; }
-.marquee__track{ display: flex; width: max-content; animation: marquee 28s linear infinite; }
+.marquee__track{ display: flex; width: max-content; animation: marquee 48s linear infinite; }  /* longer tool list → slower loop, same pace */
 .marquee__track span{
   font-family: var(--grotesk); font-weight: 600;
   font-size: clamp(1.2rem, 3vw, 2rem);

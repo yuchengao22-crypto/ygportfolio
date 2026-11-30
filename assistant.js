@@ -142,9 +142,9 @@
       zh: "点击页面上的「下载简历」即可获取她的中文简历。另有：朗涛（WPP）中国区总经理推荐信、南京大惠企业集团市场部实习证明，以及谷歌分析认证与 Adobe Photoshop 视觉设计认证 ✨",
     },
     {
-      keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "技能", "工具", "数据", "软件"],
-      en: "Skills span Business & Strategy (competitive analysis, consumer-insight research, strategic reporting), Data tools (Excel/Pivot+Lookup, Power BI, Tableau, SQL), Design (PowerPoint, Photoshop, Canva), AI (Claude, ChatGPT), certifications (Google Analytics, Adobe Photoshop) and Languages (English fluent, Chinese native).",
-      zh: "技能涵盖业务与战略（竞品分析、消费者洞察、战略报告）、数据工具（Excel 透视表/查找、Power BI、Tableau、SQL）、设计（PowerPoint、Photoshop、Canva）、AI（Claude、ChatGPT）、证书（Google Analytics、Adobe Photoshop）与语言（英语流利＋中文母语）。",
+      keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "vibe coding", "vibe", "coding", "技能", "工具", "数据", "软件"],
+      en: "Skills span Business & Strategy (competitive analysis, consumer-insight research, strategic reporting), Data tools (Excel/Pivot+Lookup, Power BI, Tableau, SQL), Design (PowerPoint, Photoshop, Canva), AI (vibe coding, AI agents, Claude, ChatGPT), certifications (Google Analytics, Adobe Photoshop) and Languages (English fluent, Chinese native).",
+      zh: "技能涵盖业务与战略（竞品分析、消费者洞察、战略报告）、数据工具（Excel 透视表/查找、Power BI、Tableau、SQL）、设计（PowerPoint、Photoshop、Canva）、AI（vibe coding、AI 智能体、Claude、ChatGPT）、证书（Google Analytics、Adobe Photoshop）与语言（英语流利＋中文母语）。",
     },
     {
       keys: ["ai agent", "ai tool", "use ai", "uses ai", "using ai", "know ai", "ai skill", "artificial intelligence", "automation", "claude", "chatgpt", "gpt", "nation ai", "ygfinanceai", "用ai", "会用ai", "智能体", "人工智能", "ai 工具", "ai工具", "ai代理"],
