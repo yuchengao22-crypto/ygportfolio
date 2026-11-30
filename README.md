@@ -17,7 +17,7 @@ assets/         your CV, portrait, and per-project images (see assets/README.txt
 - **Headline** is `Yuchen Gao.` in the hero; a commented `Portfolio` alternative sits right below it in `index.html`.
 
 ## Assets
-Your portrait and all four project decks are already wired in — each project's pop-up has an in-page **slide viewer** (‹ › buttons, arrow keys) rendered from your PDFs/PPT. The only file still to add is the résumé: **`assets/Yuchen-Gao-CV.pdf`** (the three "Download CV" buttons link to it). Details and how to refresh a deck are in [`assets/README.txt`](assets/README.txt).
+Your portrait and all four project decks are already wired in — each project's pop-up has an in-page **slide viewer** (‹ › buttons, arrow keys) rendered from your PDFs/PPT. The résumé is in two files: **`assets/Yuchen-Gao-CV-EN.pdf`** and **`assets/Yuchen-Gao-CV-ZH.pdf`** — the three "Download CV" buttons serve the one matching the current language (see `CV_FILES` in `script.js`). Details and how to refresh a deck are in [`assets/README.txt`](assets/README.txt).
 
 ## Deploy (pick one)
 1. **Netlify Drop** *(easiest)* — drag this whole folder onto <https://app.netlify.com/drop>. Instant URL.

@@ -81,8 +81,8 @@
     },
     {
       keys: ["experience", "intern", "landor", "wpp", "unionpay", "huawei", "career", "经历", "实习", "工作经历", "履历", "朗涛", "银联", "华为"],
-      en: "Her lead role: Landor (WPP) Strategy Consulting Intern (Shanghai, 2025) — her UnionPay competitive audit was adopted into the client's 2026 brand strategy, backed by a WPP China GM recommendation letter (plus a Huawei refresh). Also 3AM Entertainment (marketing, London — 200+ KOLs, +16% ROI), Nanjing Dahui Group (multi-platform influencer marketing), and UALCSSA President (17 events, 100% execution, 4 teams).",
-      zh: "她的主推经历：朗涛 Landor（WPP）策略咨询实习（上海，2025）——银联竞品审计被客户采纳进 2026 品牌策略，并获 WPP 中国区总经理推荐信（另参与华为焕新）。此外有 3AM Entertainment 市场实习（伦敦，200+ 达人、ROI +16%）、南京大惠（多平台达人营销）、以及伦艺学联主席（17 场活动、100% 执行、4 个团队）。",
+      en: "Her lead role: Landor (WPP) Strategy Consulting Intern (Shanghai, 2025) — her UnionPay competitor audit was adopted as a core reference for its 2026 brand strategy review, backed by a WPP China GM recommendation letter (plus a Huawei refresh). Also: consulting intern at Shanghai Chengyuan (Trip.com 'Art Healing Journey' proposal, adopted by the client), 3AM Entertainment (marketing, London — 13 proposals, 200+ KOLs, 650+ new members), Nanjing Dahui Group (influencer BD), UALCSSA President (17 events on schedule, 4 teams, partners incl. ZUCZUG & JNBY), and Sales Associate at Reiss London.",
+      zh: "她的主推经历：朗涛 Landor（WPP）策略咨询实习（上海，2025）——银联竞品审计报告获采纳为 2026 年品牌策略调整核心参考，并获 WPP 中国区总经理推荐信（另参与华为焕新）。此外：上海承源咨询实习顾问（携程「艺术疗愈之旅」提案获客户采纳）、3AM Entertainment 市场实习（伦敦，13 份提案、200+ 达人、社群新增 650+）、南京大惠商务实习（达人合作）、伦艺学联主席（17 场活动全部按期落地、4 个团队，合作含 ZUCZUG、JNBY），以及 Reiss 伦敦销售顾问。",
     },
     {
       keys: ["project", "portfolio", "case stud", "her work", "what work", "作品", "项目", "案例", "做过", "成果"],
@@ -111,13 +111,13 @@
     },
     {
       keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "技能", "工具", "数据", "软件"],
-      en: "Skills span Business & Strategy (competitive analysis, consumer-insight research, strategic reporting), Data tools (Excel/Pivot+Lookup, Power BI, Tableau, SQL), Design (PowerPoint, Photoshop, Canva), AI (Claude, ChatGPT, Nation AI), and Languages (English + 中文).",
-      zh: "技能涵盖业务与战略（竞品分析、消费者洞察、战略报告）、数据工具（Excel 透视表/查找、Power BI、Tableau、SQL）、设计（PowerPoint、Photoshop、Canva）、AI（Claude、ChatGPT、Nation AI）与语言（英语＋中文）。",
+      en: "Skills span Business & Strategy (competitive analysis, consumer-insight research, strategic reporting), Data tools (Excel/Pivot+Lookup, Power BI, Tableau, SQL), Design (PowerPoint, Photoshop, Canva), AI (Claude, ChatGPT), certifications (Google Analytics, Adobe Photoshop) and Languages (English fluent, Chinese native).",
+      zh: "技能涵盖业务与战略（竞品分析、消费者洞察、战略报告）、数据工具（Excel 透视表/查找、Power BI、Tableau、SQL）、设计（PowerPoint、Photoshop、Canva）、AI（Claude、ChatGPT）、证书（Google Analytics、Adobe Photoshop）与语言（英语流利＋中文母语）。",
     },
     {
       keys: ["ai agent", "ai tool", "use ai", "uses ai", "using ai", "know ai", "ai skill", "artificial intelligence", "automation", "claude", "chatgpt", "gpt", "nation ai", "ygfinanceai", "用ai", "会用ai", "智能体", "人工智能", "ai 工具", "ai工具", "ai代理"],
-      en: "Yes — she uses AI daily (Claude, ChatGPT, Nation AI) to speed up research, synthesis and reporting, and she's built her own conversational Finance AI Agents (Supplier Payment Inquiry + Internal Expense Reimbursement) — knowledge organisation, conversation-flow design, a KPI framework, and UAT testing. Try them at ygfinanceai.fun ✨",
-      zh: "会的——她每天用 AI（Claude、ChatGPT、Nation AI）加速研究、整合与报告，还自己搭建了对话式金融 AI 智能体（供应商付款查询＋内部费用报销）：涵盖知识梳理、对话流程设计、KPI 框架与 UAT 测试。可在 ygfinanceai.fun 体验 ✨",
+      en: "Yes — she uses AI daily (Claude, ChatGPT) to speed up research, synthesis and reporting, and she's built her own conversational Finance AI Agents (Supplier Payment Inquiry + Internal Expense Reimbursement) — knowledge organisation, conversation-flow design, a KPI framework, and UAT testing. Try them at ygfinanceai.fun ✨",
+      zh: "会的——她每天用 AI（Claude、ChatGPT）加速研究、整合与报告，还自己搭建了对话式金融 AI 智能体（供应商付款查询＋内部费用报销）：涵盖知识梳理、对话流程设计、KPI 框架与 UAT 测试。可在 ygfinanceai.fun 体验 ✨",
     },
     {
       keys: ["good fit", "fit for", "suitable", "right fit", "right person", "适合", "合适", "胜任", "对口"],

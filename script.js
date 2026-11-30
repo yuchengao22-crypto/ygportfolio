@@ -20,8 +20,8 @@ const I18N = {
     "statement.sub": "Consumer insight, competitive audit and content built to move brands between China and the West.",
 
     "about.title": "About",
-    "about.bio": "I'm Yuchen Gao, a Fashion Marketing & Content Creation student at UAL (GPA 3.9), graduating in 2027. I work where consumer insight meets brand strategy — and I'm bilingual and bicultural, so I can run strategy natively for brands moving between China and the West.",
-    "about.bio2": "Beyond the analysis, I'm a structured problem-solver who pairs rigorous research with creative execution. As UALCSSA President I've led four cross-functional teams, negotiated brand partnerships and delivered 17 events at 100% execution — and I move fast with modern AI tools, equally at home turning data into strategy and strategy into a story that lands in two markets.",
+    "about.bio": "I'm Yuchen Gao, a Fashion Marketing & Content Creation student at UAL (GPA 3.9), graduating in 2027, with end-to-end commercial training across the Chinese and UK markets. At Landor (WPP) I carried out competitor research and wrote insights for UnionPay and Huawei brand-strategy projects — the UnionPay report was adopted as a core reference for its annual brand strategy review. On consulting projects I use data to support client decisions; my Trip.com proposal was adopted by the client.",
+    "about.bio2": "As President of the UAL Chinese Students & Scholars Association, I secured brand partnerships from scratch with ZUCZUG, JNBY, Bodega Urban Market, London Square, HungryPanda and more, and led 4 cross-functional teams to deliver 17 large-scale events on schedule. I'm at my best turning market data into actionable plans — and seeing them through to delivery, in two languages and two markets.",
     "about.chip1": "UAL · GPA 3.9", "about.chip2": "ex-Landor (WPP)",
     "about.chip3": "Bilingual EN/中文", "about.chip4": "Beauty · Luxury · Travel",
 
@@ -34,29 +34,23 @@ const I18N = {
     "strengths.p3.title": "Content & Culture", "strengths.p3.body": "Trend forecasting, content and IP creative.",
     "strengths.p3.proof": "STEPIC trend forecast; 绿马 × 携程 IP pitch.",
     "strengths.p4.title": "AI & Intelligent Marketing",
-    "strengths.p4.body": "Practical, hands-on command of AI tools (Claude, ChatGPT, Nation AI) to accelerate research, synthesis and reporting — plus a working grasp of AI-driven, intelligent-terminal marketing: smart-channel content and multi-platform KOL distribution.",
+    "strengths.p4.body": "Practical, hands-on command of AI tools (Claude, ChatGPT) to accelerate research, synthesis and reporting — plus a working grasp of AI-driven, intelligent-terminal marketing: smart-channel content and multi-platform KOL distribution.",
     "strengths.p4.proof": "AI-accelerated audits at Landor (WPP); multi-platform KOL marketing on Douyin / Kuaishou / RED.",
 
     "work.title": "Selected Work", "work.count": "4 projects",
 
     "experience.title": "Experience",
-    "exp.1.date": "May–Aug 2025", "exp.1.role": "Strategy Consulting Intern — Landor (WPP)", "exp.1.meta": "Shanghai",
-    "exp.1.line": "Competitive brand audit adopted into the client's 2026 brand strategy; recommendation letter from the WPP China GM.",
-    "exp.2.date": "Sep 2024–Apr 2025", "exp.2.role": "Marketing Intern — 3AM Entertainment", "exp.2.meta": "London",
-    "exp.2.line": "13 campaigns, 200+ KOLs, +16% operational ROI.",
-    "exp.3.date": "2024", "exp.3.role": "New-Media Content Ops — IST Aishang Tiandi (Syntax Kaya)", "exp.3.meta": "Nanjing",
-    "exp.3.line": "Festival content calendars driving off-peak footfall.",
-    "exp.4.date": "Feb 2025–present", "exp.4.role": "President — UALCSSA", "exp.4.meta": "London",
-    "exp.4.line": "17 large events, 100% execution, 4 cross-functional teams; partnerships incl. Haidilao, Panda, London Square.",
 
     "skills.title": "Skills",
-    "skills.biz": "Business & Strategy", "skills.bizList": "Competitive analysis · Consumer-insight research · Strategic reporting · Cross-functional collaboration",
-    "skills.data": "Data tools & models", "skills.dataList": "Excel (Pivot Table / Lookup) · Power BI · Tableau · SQL",
+    "skills.biz": "Business & Strategy", "skills.bizList": "Competitor analysis · Consumer insight · Market research · Strategic report writing · Brand positioning · Event planning & delivery · Business negotiation · Budget control · Cross-team coordination",
+    "skills.data": "Data tools & models", "skills.dataList": "Excel (PivotTables / Lookup) · Power BI · Tableau · SQL · ChatGPT / Claude",
     "skills.design": "Design & presentation", "skills.designList": "PowerPoint · Adobe Photoshop · Canva",
-    "skills.lang": "Languages", "skills.langList": "English (fluent, written & spoken) · 中文",
+    "skills.lang": "Languages", "skills.langList": "English (fluent, written & spoken) · Chinese (native)",
     "skills.recognition": "Recommendation & Certificates",
     "skills.rec1": "Recommendation letter — Landor (WPP) China GM",
     "skills.rec2": "Internship certificate — Nanjing Dahui Enterprise Group (Marketing)",
+    "skills.rec3": "Google Analytics Certification",
+    "skills.rec4": "Adobe Photoshop Visual Design Certification",
 
     "contact.title": "Let's work together.", "contact.wechat": "WeChat: yuchen_L2827",
 
@@ -82,8 +76,8 @@ const I18N = {
     "statement.sub": "以消费者洞察、竞品审计与内容，助力品牌往返于中国与西方市场。",
 
     "about.title": "关于",
-    "about.bio": "我是高语辰，伦敦艺术大学时尚营销与内容创作专业在读（GPA 3.9），将于2027年完成学业。我专注于消费者洞察与品牌策略的结合，中英双语、双文化背景，能为往返中西市场的品牌原生地做策略。",
-    "about.bio2": "除了分析能力，我更是一个结构化的问题解决者，既能做严谨研究，也能完成有创意的落地。作为伦艺学联主席，我带领四个跨职能团队、谈成品牌合作，并以100%执行率落地17场活动；同时善用现代AI工具高效工作——既能把数据转化为策略，也能把策略讲成在中西两个市场都立得住的故事。",
+    "about.bio": "我是高语辰，伦敦艺术大学时尚营销与内容创作专业在读（GPA 3.9），2027年毕业，在中英两个市场完成了完整的商业训练。在 Landor（WPP）承担银联、华为品牌战略项目的竞品研究与洞察撰写，报告获银联项目组采纳为年度品牌策略调整核心参考；在咨询项目中以数据支撑客户决策，携程提案最终获客户采纳。",
+    "about.bio2": "作为伦艺中国学联主席，我从零谈下 ZUCZUG、JNBY、Bodega Urban Market、London Square、熊猫外卖等品牌合作，带领 4 个跨职能团队落地 17 场大型活动，全部按期完成。我擅长把市场数据转成可执行方案，并亲手推动落地——在中英两种语言、两个市场之间。",
     "about.chip1": "UAL · GPA 3.9", "about.chip2": "前 Landor（WPP）",
     "about.chip3": "中英双语", "about.chip4": "美妆 · 奢侈品 · 旅行",
 
@@ -96,29 +90,23 @@ const I18N = {
     "strengths.p3.title": "内容与文化", "strengths.p3.body": "趋势预测、内容与IP创意。",
     "strengths.p3.proof": "STEPIC 趋势预测；绿马 × 携程 IP 提案。",
     "strengths.p4.title": "AI 与智能营销",
-    "strengths.p4.body": "扎实的 AI 工具实战能力（Claude、ChatGPT、Nation AI），用于加速研究、整合与报告产出；并理解与实践 AI 驱动的智能终端营销——智能渠道内容与多平台达人分发。",
+    "strengths.p4.body": "扎实的 AI 工具实战能力（Claude、ChatGPT），用于加速研究、整合与报告产出；并理解与实践 AI 驱动的智能终端营销——智能渠道内容与多平台达人分发。",
     "strengths.p4.proof": "Landor（WPP）AI 加速竞品审计；抖音 / 快手 / 小红书多平台达人营销。",
 
     "work.title": "精选作品", "work.count": "4 个项目",
 
     "experience.title": "经历",
-    "exp.1.date": "2025年5–8月", "exp.1.role": "策略咨询实习生 — Landor（WPP）", "exp.1.meta": "上海",
-    "exp.1.line": "竞品品牌审计被客户纳入2026品牌策略；获WPP中国区总经理推荐信。",
-    "exp.2.date": "2024年9月–2025年4月", "exp.2.role": "市场营销实习生 — 3AM Entertainment", "exp.2.meta": "伦敦",
-    "exp.2.line": "13个项目，200+ KOL，运营ROI +16%。",
-    "exp.3.date": "2024", "exp.3.role": "新媒体内容运营 — 爱尚天地（Syntax Kaya）", "exp.3.meta": "南京",
-    "exp.3.line": "节庆内容日历，拉动淡季客流。",
-    "exp.4.date": "2025年2月–至今", "exp.4.role": "主席 — UALCSSA", "exp.4.meta": "伦敦",
-    "exp.4.line": "17场大型活动，100%执行，4个跨职能团队；核心合作含海底捞、熊猫、London Square。",
 
     "skills.title": "技能",
-    "skills.biz": "业务与战略", "skills.bizList": "竞品分析 · 消费者洞察研究 · 战略报告撰写 · 跨部门协作",
-    "skills.data": "数据工具及模型", "skills.dataList": "Excel（Pivot Table / Lookup）· Power BI · Tableau · SQL",
+    "skills.biz": "业务与战略", "skills.bizList": "竞品分析 · 消费者洞察 · 市场调研 · 战略报告撰写 · 品牌定位 · 活动策划与落地 · 商务谈判 · 预算管控 · 跨部门协调",
+    "skills.data": "数据工具及模型", "skills.dataList": "Excel（数据透视 / Lookup）· Power BI · Tableau · SQL · ChatGPT / Claude",
     "skills.design": "设计与演示", "skills.designList": "PowerPoint · Adobe Photoshop · 可画 Canva",
-    "skills.lang": "语言", "skills.langList": "英语（书面及口语流利）· 中文",
+    "skills.lang": "语言", "skills.langList": "英语（书面与口语流利）· 中文（母语）",
     "skills.recognition": "推荐与证书",
     "skills.rec1": "朗涛（WPP 集团）中国区总经理推荐信",
-    "skills.rec2": "南京大惠企业集团发展有限公司市场部实习证明",
+    "skills.rec2": "南京大惠企业集团市场部实习证明",
+    "skills.rec3": "谷歌分析认证（Google Analytics）",
+    "skills.rec4": "Adobe Photoshop 视觉设计认证",
 
     "contact.title": "期待与你合作", "contact.wechat": "微信：yuchen_L2827",
 
@@ -183,68 +171,103 @@ const PROJECTS = [
   }
 ];
 
-/* ---------- 2b · EXPERIENCE DATA (from CV, bilingual) ---------- */
+/* ---------- 2b · EXPERIENCE DATA (from CV, bilingual — Nov 2026 CV) ---------- */
 const EXPERIENCE = [
   {
     type: "edu",
     org:  { en: "University of the Arts London", zh: "伦敦艺术大学" },
-    role: { en: "BA Fashion Marketing & Content Creation · GPA 3.9", zh: "时尚营销与内容创作（GPA 3.9）" },
+    role: { en: "BA Fashion Marketing & Content Creation", zh: "时尚营销与内容创作（本科）" },
     loc:  { en: "London, UK", zh: "伦敦，英国" },
-    date: { en: "Sep 2024 – Jul 2027", zh: "2024年9月 – 2027年7月" },
+    date: { en: "Sep 2024 – Jun 2027", zh: "2024年9月 – 2027年6月" },
     bullets: [
-      { text: { en: "Core courses: Brand Marketing, International Marketing Strategy, Digital Marketing & Content Creation, Consumer Behaviour & Data Analysis, Industry Transformation & Future Trends.", zh: "核心课程：品牌营销、国际营销策略、数字营销与内容创作、消费者行为与数据分析、行业转型与未来趋势。" } }
+      { lead: { en: "Core modules", zh: "核心课程" },
+        text: { en: "Brand Marketing, International Marketing Strategy, Digital Marketing and Content Creation, Consumer Behaviour and Data Analytics, Industry Transformation and Future Trends.", zh: "品牌营销、国际营销策略、数字营销与内容创作、消费者行为与数据分析、行业转型与未来趋势。" } },
+      { lead: { en: "Live projects", zh: "实战项目" },
+        text: { en: "using brands such as Loewe, Clarins, On and Fenty Beauty as case studies, completed brand diagnostics, strategy and marketing plans, and data analysis reports.", zh: "以 Loewe、Clarins、On、Fenty Beauty 等品牌为课题，完成品牌诊断、战略及营销策略制定与数据分析报告。" } }
     ]
   },
   {
-    org:  { en: "Landor (WPP)", zh: "Landor（WPP）" },
+    org:  { en: "UAL Chinese Students & Scholars Association (UALCSSA)", zh: "伦敦艺术大学中国学联（UALCSSA）" },
+    role: { en: "President (formerly Head of External Relations)", zh: "主席（前任外联部部长）" },
+    loc:  { en: "London, UK", zh: "伦敦，英国" },
+    date: { en: "Feb 2025 – present", zh: "2025年2月 – 至今" },
+    bullets: [
+      { lead: { en: "Building partnerships from 0 to 1", zh: "商务合作从 0 到 1" },
+        text: { en: "led partnerships with key partners including ZUCZUG, JNBY, Bodega Urban Market, London Square and HungryPanda — pitching independently, tailoring partnership terms and building long-term communication channels to secure funding and in-kind support for annual events.", zh: "主导 ZUCZUG、JNBY、Bodega Urban Market、London Square、熊猫外卖等核心伙伴合作，独立提案、定制合作条款并搭建长期沟通机制，为年度活动争取资金与物料支持。" } },
+      { lead: { en: "Event planning & delivery", zh: "活动策划与落地" },
+        text: { en: "planned two editions (2025 and 2026) of the UALCSSA x ICCSSA dating show 'If You Are the One' — pre-event planning, guest recruitment, promotion and on-site materials, sponsorship terms and ticketing; generated 100M+ impressions across platforms, helped sponsors and guests gain 150K+ followers in total, and reached No. 41 on Douyin's trending list.", zh: "策划 2025、2026 两届 UALCSSA x ICCSSA 非诚勿扰，包括活动前期策划、嘉宾招募、宣发及现场物料统筹、招商细则、售票平台制作等，全平台获得亿级全网曝光，累计助力赞助商及嘉宾粉丝增长 15 万+，获抖音热搜榜第 41 位。" } },
+      { lead: { en: "Team management & on-site problem solving", zh: "团队管理与突发处置" },
+        text: { en: "managed 4 cross-functional teams across task allocation, progress tracking and on-site issues; delivered 17 large-scale events (including the Dangxia Exhibition 2025 and 2026 and the Beijing New Youth Forum), all completed on schedule.", zh: "管理 4 个跨职能团队，统筹分工、进度管控与现场突发处置，累计落地 17 场大型活动（2025 当下展、2026 当下展、北京新青年论坛等），全部按期完成落地。" } },
+      { lead: { en: "Cross-university collaboration", zh: "跨校协作与影响力" },
+        text: { en: "co-hosted events such as the 2025 Chinese and International Student Exchange Summit with Imperial College London, UCL and the University of Chicago, raising the association's profile among student organisations in the UK, China and the US.", zh: "与帝国理工、UCL、芝加哥大学联合举办 2025 届中外学子交流峰会等活动，扩大学联在中英美学生组织中的影响力。" } }
+    ]
+  },
+  {
+    org:  { en: "Landor (WPP Group)", zh: "Landor 朗涛（WPP 集团）" },
     role: { en: "Strategy Consulting Intern", zh: "策略咨询实习生" },
     loc:  { en: "Shanghai, China", zh: "上海，中国" },
     date: { en: "May – Aug 2025", zh: "2025年5月 – 2025年8月" },
     bullets: [
-      { lead: { en: "UnionPay competitive brand audit", zh: "银联竞品品牌审计" },
-        text: { en: "ran market intelligence and desk research across the payments sector, collected multi-dimensional competitor data and built a structured database (supporting 2 client proposals); built a comparison framework, quantified UnionPay's gap versus Alipay and WeChat Pay, and produced 2 heatmaps pinpointing 5 core optimisation directions.", zh: "开展支付赛道的市场情报与案头研究，收集多维竞品数据并搭建结构化数据库（支撑2次提案）；构建对比框架，定量分析银联与支付宝、微信支付的差距，输出2份热力图，明确5个核心优化方向。" } },
-      { lead: { en: "Insight synthesis & report delivery", zh: "洞察整合与报告交付" },
-        text: { en: "turned analysis into actionable strategy and co-wrote the brand-positioning, user-insight and optimisation chapters — the report was adopted by the UnionPay team as a core reference for its 2026 brand strategy.", zh: "将分析结论转化为可落地策略，参与撰写品牌定位、用户洞察与优化建议三大章节；报告获银联项目组采纳，成为其2026年品牌策略调整的核心参考。" } },
+      { lead: { en: "UnionPay competitor brand audit", zh: "银联竞品品牌审计" },
+        text: { en: "ran market intelligence and desk research on the payments sector and built a structured competitor database, improving the team's search efficiency by ~30% and supporting 2 fast-turnaround pitches; built a three-dimensional framework (brand differentiation, market share, customer loyalty) quantifying UnionPay's gap with Alipay and WeChat Pay, producing 2 competitor heat maps and 5 core areas for improvement.", zh: "开展金融支付赛道市场情报与案头研究，搭建结构化竞品数据库，将团队检索效率提升约 30%，支撑 2 次快速提案；构建品牌差异化、市场份额、用户忠诚度三维对比框架，量化银联与支付宝、微信支付的差距，输出 2 份竞品热力图、明确 5 个核心优化方向。" } },
+      { lead: { en: "Insight synthesis & report delivery", zh: "洞察提炼与报告交付" },
+        text: { en: "wrote three chapters — 'Brand Positioning Comparison', 'Consumer Insights' and 'Recommendations'; the report was adopted by the UnionPay project team as a core reference for its 2026 brand strategy review.", zh: "撰写「品牌定位对比、用户洞察、优化建议」三大章节，报告获银联项目组采纳为 2026 年品牌策略调整核心参考。" } },
       { lead: { en: "Huawei brand refresh", zh: "华为品牌焕新" },
-        text: { en: "used a comparison framework and Tableau to break down positioning differences and deliver actionable recommendations; ran AI-assisted research (ChatGPT, Claude, Nation AI) to compress research and reporting cycles; coordinated Landor design and WPP marketing teams against weekly milestones.", zh: "运用对比分析框架与Tableau拆解定位差异、输出可落地建议；以AI辅助调研（ChatGPT、Claude、Nation AI）缩短案头研究与报告周期；协同朗涛设计与WPP市场团队推进周度里程碑。" } }
+        text: { en: "cleaned and verified consumer-survey and industry data and assessed refresh directions against 5 metrics including brand awareness and favourability; worked with Landor brand design and WPP Marketing across 12 key milestones, resolving 2 conflicting requirements for on-time delivery; used ChatGPT and Claude to shorten the cycle from desk research to finished report.", zh: "清洗核验消费者调研与行业报告数据，就用户认知、品牌好感度等 5 项指标量化评估焕新方向；协同 Landor 品牌设计、WPP Marketing 等团队跟进 12 个关键里程碑，化解 2 次需求冲突，保障按期交付；使用 ChatGPT、Claude 等工具显著缩短案头研究到报告产出的周期。" } }
     ],
-    note: { en: "Backed by a recommendation letter from the WPP China GM.", zh: "并获WPP中国区总经理推荐信背书。" }
+    note: { en: "Backed by a recommendation letter from the Landor (WPP) China GM.", zh: "并获朗涛（WPP）中国区总经理推荐信背书。" }
+  },
+  {
+    org:  { en: "Shanghai Chengyuan Enterprise Management Consulting", zh: "上海承源企业管理咨询有限公司" },
+    role: { en: "Intern Consultant (Remote)", zh: "实习咨询顾问（远程）" },
+    loc:  { en: "Shanghai, China", zh: "上海，中国" },
+    date: { en: "Jul – Dec 2025", zh: "2025年7月 – 2025年12月" },
+    bullets: [
+      { lead: { en: "Trip.com 'Art Healing Journey' strategy proposal", zh: "携程「艺术疗愈之旅」战略提案" },
+        text: { en: "through 80+ in-depth interviews and data from 300+ consumers, identified two core segments — high-pressure working professionals and families with children — and their core need for 'emotional healing + immersive experiences'.", zh: "通过 80+ 深度访谈与 300+ 消费者数据锁定高压职场人、亲子家庭两类核心客群，提炼「情绪疗愈 + 沉浸体验」核心需求。" } },
+      { lead: { en: "Opportunity identification & solution design", zh: "机会识别与方案设计" },
+        text: { en: "assessed 5+ competitors' offerings to produce a differentiation opportunity report, and iterated the proposal framework over 3 rounds with the client's product and marketing teams; the final proposal was adopted by the client.", zh: "评估 5+ 竞品布局输出差异化机会报告，联合客户产品与市场团队 3 轮迭代方案框架，最终提案获客户采纳。" } }
+    ]
   },
   {
     org:  { en: "3AM Entertainment", zh: "3AM Entertainment" },
     role: { en: "Marketing Intern", zh: "市场部实习生" },
     loc:  { en: "London, UK", zh: "伦敦，英国" },
-    date: { en: "Sep 2024 – Apr 2025", zh: "2024年9月 – 2025年4月" },
+    date: { en: "Oct 2024 – Apr 2025", zh: "2024年10月 – 2025年4月" },
     bullets: [
-      { text: { en: "Produced 13 creative proposals and ran offline events (gallery, KTV, bar, product launches), driving 650+ new community members and building reusable execution templates.", zh: "产出13份创意提案，统筹画廊、KTV、酒吧、产品发布等线下活动，带动社群新增650+用户，沉淀可复用执行模板。" } },
-      { text: { en: "Developed 200+ London store-visit KOL/KOC partnerships, lifting brand exposure and awareness in the target market.", zh: "对接200+伦敦探店类KOL/KOC合作推广，提升品牌在目标市场的曝光与知名度。" } },
-      { text: { en: "Built detailed event budgets and controlled venue and material costs, improving operational ROI by 16% without compromising quality.", zh: "制定精细化活动预算，严控场地与物料成本，在保障质量前提下将运营ROI提升16%。" } }
+      { text: { en: "Produced 13 creative proposals and coordinated offline events (gallery shows, KTV nights, bar events, product launches), growing the community by 650+ users and building reusable execution templates.", zh: "产出 13 份创意提案，统筹画廊、KTV、酒吧、产品发布等线下活动，带动社群新增 650+ 用户，沉淀可复用执行模板。" } },
+      { text: { en: "Engaged 200+ London venue-review KOLs/KOCs to boost brand exposure; drew up detailed event budgets and kept venue and material costs tightly under control.", zh: "对接 200+ 伦敦探店类 KOL/KOC 提升品牌曝光；制定精细化活动预算，严控场地与物料成本。" } }
     ]
   },
   {
-    org:  { en: "Nanjing Dahui Group (Nanjing Da Pai Dang)", zh: "南京大惠企业集团（南京大排档）" },
+    org:  { en: "Nanjing Dahui Enterprise Group (Nanjing Da Pai Dang)", zh: "南京大惠企业集团（南京大排档）" },
     role: { en: "Business Development Intern", zh: "商务部实习生" },
     loc:  { en: "Nanjing, China", zh: "南京，中国" },
     date: { en: "Jul – Aug 2024", zh: "2024年7月 – 2024年8月" },
     bullets: [
-      { text: { en: "Analysed food-sector trends, formats and sales data across Douyin, Kuaishou, Video Accounts and Taobao; used influencers' track records to flag category-fit risks early, avoiding ineffective collaborations and saving high slot fees.", zh: "分析抖音/快手/视频号/淘宝美食赛道趋势、玩法及销售数据，结合达人历史带货表现提前识别品类适配风险，规避无效合作、节省高额坑位费。" } },
-      { text: { en: "Liaised with influencers and MCN agencies on negotiation, scheduling, client relations and deal-making; coordinated multi-platform influencer resources to land brand collaborations and optimise budget efficiency.", zh: "对接达人及MCN机构，支持合作洽谈、排期跟进、客情维护与商务谈判；统筹多平台达人资源，高效落地品牌合作、优化预算效率。" } }
+      { text: { en: "Analysed food-category trends and sales data on Douyin, Kuaishou, WeChat Channels and Taobao, using influencers' past sales performance to flag category-fit risks early — avoiding ineffective partnerships and costly placement fees.", zh: "分析抖音、快手、视频号、淘宝美食赛道趋势与销售数据，结合达人历史带货表现提前识别品类适配风险，规避无效合作、节省高额坑位费。" } },
+      { text: { en: "Liaised with influencers and MCN agencies on partnership negotiations, scheduling and relationship management to deliver brand partnerships efficiently.", zh: "对接达人与 MCN 机构，支持合作洽谈、排期跟进与客情维护，高效落地品牌合作项目。" } }
     ]
   },
   {
-    org:  { en: "UAL Chinese Students & Scholars Association (UALCSSA)", zh: "伦敦艺术大学中国学联（UALCSSA）" },
-    role: { en: "President", zh: "主席" },
+    org:  { en: "Reiss", zh: "Reiss" },
+    role: { en: "Sales Associate", zh: "销售顾问" },
     loc:  { en: "London, UK", zh: "伦敦，英国" },
-    date: { en: "Feb 2025 – present", zh: "2025年2月 – 至今" },
+    date: { en: "Oct 2025 – present", zh: "2025年10月 – 至今" },
     bullets: [
-      { text: { en: "Led partnerships with Haidilao, Panda Takeaway, EasyTransfer and London Square — independent proposals, custom terms and long-term comms mechanisms; secured sponsorship in funds and resources to power the annual programme.", zh: "主导海底捞、熊猫外卖、易思汇、London Square 等核心伙伴合作，独立提案、定制条款并建立长期沟通机制；统筹赞助资源，争取资金与物资支持，保障年度活动推进。" } },
-      { text: { en: "Ran the full lifecycle of large cross-university events and managed 4 cross-functional teams — delivering 17 major events (yacht party, Beijing forum and more) at 100% execution and markedly raising the association's UK-wide profile.", zh: "统筹跨院校大型活动全流程，管理4个跨职能团队，分工、进度与突发处置并行；成功落地17场大型活动（游艇派对、北京论坛等），100%顺利执行，显著提升学联全英影响力。" } }
+      { text: { en: "Serve customers of many nationalities — reading non-verbal cues and real needs, adapting communication style and offering personalised styling advice that converts while upholding the brand's premium image.", zh: "服务多国籍顾客，快速识别非语言信号与真实需求并调整沟通方式，结合产品知识与搭配审美提供个性化建议、引导购买决策，维护品牌高端形象。" } },
+      { text: { en: "Support the VM team with seasonal launches and window/in-store display changes; feed customer fitting feedback and sell-through data back to VM and the store manager to inform display and restocking decisions.", zh: "依据品牌陈列手册配合 VM 团队执行季节性上新与橱窗/店内陈列调整；收集顾客试穿反馈与货品动销情况同步 VM 与店长，为陈列调整与补货提供一线参考。" } }
     ]
   }
 ];
 
 /* ---------- 3 · LANGUAGE TOGGLE ---------- */
 let currentLang = "zh";
+
+const CV_FILES = {
+  en: { href: "assets/Yuchen-Gao-CV-EN.pdf", name: "Yuchen_Mia_Gao_CV_EN.pdf" },
+  zh: { href: "assets/Yuchen-Gao-CV-ZH.pdf", name: "高语辰_简历.pdf" }
+};
 
 function applyLang(lang){
   currentLang = lang;
@@ -258,6 +281,13 @@ function applyLang(lang){
       el.textContent = val;
       requestAnimationFrame(() => el.classList.remove("lang-fade"));
     }
+  });
+
+  // Download-CV buttons: Chinese CV on the 中 page, English CV on the EN page
+  const cv = CV_FILES[lang];
+  document.querySelectorAll("a[data-cv]").forEach(a => {
+    a.setAttribute("href", cv.href);
+    a.setAttribute("download", cv.name);
   });
 
   // toggle visual state
@@ -483,18 +513,3 @@ applyLang("zh");
 observeReveals();
 syncAboutPortrait();
 
-/* Download-CV links: if the PDF isn't in the project yet, don't 404 —
-   route the click to the Contact section instead. Once the file exists
-   (HEAD 200), the links behave as normal downloads. */
-(async () => {
-  const cvLinks = document.querySelectorAll('a[href$="Yuchen-Gao-CV.pdf"]');
-  if (!cvLinks.length) return;
-  let exists = false;
-  try { exists = (await fetch(cvLinks[0].getAttribute("href"), { method: "HEAD" })).ok; } catch (e) {}
-  if (exists) return; // real file present → leave native download behavior
-  cvLinks.forEach((a) => a.addEventListener("click", (e) => {
-    e.preventDefault();
-    const c = document.getElementById("contact");
-    if (c) c.scrollIntoView({ behavior: "smooth" });
-  }));
-})();

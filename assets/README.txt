@@ -12,8 +12,11 @@ ALREADY WIRED IN
   ‹ › buttons, arrow keys, slide counter). Originals were 60–90 MB each; these
   web-optimised slide images total ~20 MB so the site stays fast and deploys by drag-and-drop.
 
-STILL TO ADD
-  Yuchen-Gao-CV.pdf                ← bilingual résumé (the "Download CV" button × 3 links here)
+CV (updated Nov 2026)
+  Yuchen-Gao-CV-EN.pdf             ← English CV — served by "Download CV" on the EN page
+  Yuchen-Gao-CV-ZH.pdf             ← Chinese CV (高语辰_简历) — served on the 中 page
+  To update: replace the file(s) with the same name. If the CV content changes, also update
+  EXPERIENCE / about.* / skills.* in script.js and api/knowledge.js (the AI assistant).
 
 NOTES
   • Landor has NO deck on purpose — it's client-confidential (UnionPay). The pop-up shows a
