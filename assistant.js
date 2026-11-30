@@ -281,7 +281,9 @@
     row.innerHTML =
       (role === "user" ? "" : '<span class="asst__row-avatar" aria-hidden="true"></span>') +
       '<div class="asst__bubble"></div>';
-    row.querySelector(".asst__bubble").textContent = text;
+    // Bubbles are plain text: drop markdown bold/heading marks if the model adds them.
+    const clean = role === "user" ? text : String(text).replace(/\*\*(.+?)\*\*/g, "$1").replace(/^#{1,6}\s+/gm, "");
+    row.querySelector(".asst__bubble").textContent = clean;
     log.appendChild(row);
     log.scrollTop = log.scrollHeight;
     return row;
