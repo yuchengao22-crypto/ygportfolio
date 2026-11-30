@@ -15,7 +15,8 @@ ALREADY WIRED IN
 CV (updated Nov 2026)
   Yuchen-Gao-CV-EN.pdf             ← English CV — served by "Download CV" on the EN page
   Yuchen-Gao-CV-ZH.pdf             ← Chinese CV (高语辰_简历) — served on the 中 page
-  To update: replace the file(s) with the same name. If the CV content changes, also update
+  To update: replace the file(s) with the same name AND bump CV_VERSION in script.js (plus the
+  ?v= on the three Download CV links in index.html) — /assets/ is cached for a year. If the CV content changes, also update
   EXPERIENCE / about.* / skills.* in script.js and api/knowledge.js (the AI assistant).
 
 NOTES

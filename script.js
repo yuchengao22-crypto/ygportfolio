@@ -272,9 +272,12 @@ const EXPERIENCE = [
 /* ---------- 3 · LANGUAGE TOGGLE ---------- */
 let currentLang = "zh";
 
+// Bump CV_VERSION whenever a CV PDF is replaced: /assets/ is cached for a year
+// (vercel.json), so the query string forces browsers to fetch the new file.
+const CV_VERSION = "2026-11-30";
 const CV_FILES = {
-  en: { href: "assets/Yuchen-Gao-CV-EN.pdf", name: "Yuchen_Mia_Gao_CV_EN.pdf" },
-  zh: { href: "assets/Yuchen-Gao-CV-ZH.pdf", name: "高语辰_简历.pdf" }
+  en: { href: "assets/Yuchen-Gao-CV-EN.pdf?v=" + CV_VERSION, name: "Yuchen_Mia_Gao_CV_EN.pdf" },
+  zh: { href: "assets/Yuchen-Gao-CV-ZH.pdf?v=" + CV_VERSION, name: "高语辰_简历.pdf" }
 };
 
 function applyLang(lang){
