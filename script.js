@@ -20,9 +20,9 @@ const I18N = {
     "statement.sub": "Consumer insight, competitive audit and content built to move brands between China and the West.",
 
     "about.title": "About",
-    "about.bio": "I'm Yuchen Gao, a Fashion Marketing & Content Creation student at UAL (GPA 3.9), graduating in 2027, with end-to-end commercial training across the Chinese and UK markets. At Landor (WPP) I carried out competitor research and wrote insights for UnionPay and Huawei brand-strategy projects — the UnionPay report was adopted as a core reference for its annual brand strategy review. On consulting projects I use data to support client decisions; my Trip.com proposal was adopted by the client.",
+    "about.bio": "I'm Yuchen Gao, a Fashion Marketing & Content Creation student at UAL, graduating in 2027, with end-to-end commercial training across the Chinese and UK markets. At Landor (WPP) I carried out competitor research and wrote insights for UnionPay and Huawei brand-strategy projects — the UnionPay report was adopted as a core reference for its annual brand strategy review. On consulting projects I use data to support client decisions; my Trip.com proposal was adopted by the client.",
     "about.bio2": "As President of the UAL Chinese Students & Scholars Association, I secured brand partnerships from scratch with ZUCZUG, JNBY, Bodega Urban Market, London Square, HungryPanda and more, and led 4 cross-functional teams to deliver 17 large-scale events on schedule. I'm at my best turning market data into actionable plans — and seeing them through to delivery, in two languages and two markets.",
-    "about.chip1": "UAL · GPA 3.9", "about.chip2": "ex-Landor (WPP)",
+    "about.chip1": "UAL · Class of 2027", "about.chip2": "ex-Landor (WPP)",
     "about.chip3": "Bilingual EN/中文", "about.chip4": "Beauty · Luxury · Travel",
 
     "strengths.title": "Capabilities",
@@ -76,9 +76,9 @@ const I18N = {
     "statement.sub": "以消费者洞察、竞品审计与内容，助力品牌往返于中国与西方市场。",
 
     "about.title": "关于",
-    "about.bio": "我是高语辰，伦敦艺术大学时尚营销与内容创作专业在读（GPA 3.9），2027年毕业，在中英两个市场完成了完整的商业训练。在 Landor（WPP）承担银联、华为品牌战略项目的竞品研究与洞察撰写，报告获银联项目组采纳为年度品牌策略调整核心参考；在咨询项目中以数据支撑客户决策，携程提案最终获客户采纳。",
+    "about.bio": "我是高语辰，伦敦艺术大学时尚营销与内容创作专业在读，2027年毕业，在中英两个市场完成了完整的商业训练。在 Landor（WPP）承担银联、华为品牌战略项目的竞品研究与洞察撰写，报告获银联项目组采纳为年度品牌策略调整核心参考；在咨询项目中以数据支撑客户决策，携程提案最终获客户采纳。",
     "about.bio2": "作为伦艺中国学联主席，我从零谈下 ZUCZUG、JNBY、Bodega Urban Market、London Square、熊猫外卖等品牌合作，带领 4 个跨职能团队落地 17 场大型活动，全部按期完成。我擅长把市场数据转成可执行方案，并亲手推动落地——在中英两种语言、两个市场之间。",
-    "about.chip1": "UAL · GPA 3.9", "about.chip2": "前 Landor（WPP）",
+    "about.chip1": "UAL · 2027届", "about.chip2": "前 Landor（WPP）",
     "about.chip3": "中英双语", "about.chip4": "美妆 · 奢侈品 · 旅行",
 
     "strengths.title": "能力",

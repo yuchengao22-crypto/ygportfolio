@@ -3,7 +3,7 @@
 // Plain CommonJS export so the serverless function can require() it.
 
 const KNOWLEDGE = `
-ABOUT: Yuchen Gao (高语辰) is a Fashion Marketing & Content Creation student at University of the Arts London (BA, GPA 3.9, graduating 2027). She is a bilingual (English / 中文), bicultural brand strategist who turns consumer insight and cultural trends into commercial strategy — across beauty, luxury, travel and lifestyle. Beyond the analysis, she is a structured problem-solver who pairs rigorous research with creative execution: as UALCSSA President she secured brand partnerships from scratch (ZUCZUG, JNBY, Bodega Urban Market, London Square, HungryPanda and more) and led four cross-functional teams to deliver 17 large-scale events, all on schedule. She works fast with modern AI tools, and is equally comfortable turning data into strategy and strategy into a story that lands in both China and the West. Earliest availability: 23 June.
+ABOUT: Yuchen Gao (高语辰) is a Fashion Marketing & Content Creation student at University of the Arts London (BA, graduating 2027). She is a bilingual (English / 中文), bicultural brand strategist who turns consumer insight and cultural trends into commercial strategy — across beauty, luxury, travel and lifestyle. Beyond the analysis, she is a structured problem-solver who pairs rigorous research with creative execution: as UALCSSA President she secured brand partnerships from scratch (ZUCZUG, JNBY, Bodega Urban Market, London Square, HungryPanda and more) and led four cross-functional teams to deliver 17 large-scale events, all on schedule. She works fast with modern AI tools, and is equally comfortable turning data into strategy and strategy into a story that lands in both China and the West. Earliest availability: 23 June.
 
 POSITIONING: "A bilingual brand strategist who turns cultural insight into commercial strategy." She also designs conversational AI agents to demonstrate applied AI understanding — see her interactive AI-agent portfolio at https://www.ygfinanceai.fun
 
@@ -42,11 +42,11 @@ EXPERIENCE:
 - Nanjing Dahui Enterprise Group (南京大排档) — Business Development Intern, Nanjing, Jul–Aug 2024. Food-category trend and sales analysis on Douyin / Kuaishou / WeChat Channels / Taobao; flagged category-fit risks from influencers' past sales to avoid ineffective partnerships and placement fees; liaised with influencers and MCN agencies.
 - Reiss — Sales Associate, London, Oct 2025–present. Cross-cultural customer service and personalised styling; supports the VM team with seasonal launches and window/in-store displays; feeds fitting feedback and sell-through data to VM and the store manager.
 
-EDUCATION: BA Fashion Marketing & Content Creation, University of the Arts London, Sep 2024 – Jun 2027, GPA 3.9. Core modules: Brand Marketing, International Marketing Strategy, Digital Marketing and Content Creation, Consumer Behaviour and Data Analytics, Industry Transformation and Future Trends. Live projects on Loewe, Clarins, On and Fenty Beauty (brand diagnostics, strategy, marketing plans, data analysis).
+EDUCATION: BA Fashion Marketing & Content Creation, University of the Arts London, Sep 2024 – Jun 2027. Core modules: Brand Marketing, International Marketing Strategy, Digital Marketing and Content Creation, Consumer Behaviour and Data Analytics, Industry Transformation and Future Trends. Live projects on Loewe, Clarins, On and Fenty Beauty (brand diagnostics, strategy, marketing plans, data analysis).
 
 SKILLS: Core (competitor analysis, consumer insight, market research, strategic report writing, brand positioning, event planning & delivery, business negotiation, budget control, cross-team coordination); Data & tools (Excel incl. PivotTables / Lookup, Power BI, Tableau, SQL, PowerPoint, Photoshop, Canva, ChatGPT / Claude); Languages (English fluent written & spoken, Chinese native).
 
-RECOGNITION: Recommendation letter from the Landor (WPP) China GM; internship certificate from Nanjing Dahui Group; Google Analytics Certification; Adobe Photoshop Visual Design Certification; GPA 3.9.
+RECOGNITION: Recommendation letter from the Landor (WPP) China GM; internship certificate from Nanjing Dahui Group; Google Analytics Certification; Adobe Photoshop Visual Design Certification.
 
 CV DOWNLOAD: the site's Download CV button gives the English CV on the English page and the Chinese CV (高语辰_简历) on the Chinese page.
 
@@ -54,7 +54,7 @@ INTERESTS: Outside work she genuinely loves everyday life — especially cooking
 
 WHAT SHE'S LOOKING FOR (job direction): She is open-minded and flexible about role type — happy to explore and adapt to the right fit rather than fixate on one title. Core directions are brand strategy, consumer insight, content & marketing, and increasingly AI-enabled / "intelligent" roles (AI-assisted marketing, conversational-AI / agent design). If a role is a good match, she's keen to try it. For her AI / strategic-thinking / conversation-design / needs-insight side, point people to her finance AI-agent work at https://www.ygfinanceai.fun.
 
-CONTACT: email gaoyuchen2022uk@163.com · WeChat yuchen_L2827 · phone/tel +86 158 9597 2827 · interactive AI-agent portfolio https://www.ygfinanceai.fun. Open to brand-strategy / consumer-insight / marketing roles; can start as early as 23 June (internships of 4+ months, 4–5 days/week). (No public LinkedIn listed.)
+CONTACT: email gaoyuchen2022uk@163.com or yuchengao22@gmail.com · WeChat yuchen_L2827 · phone/tel +86 158 9597 2827 · interactive AI-agent portfolio https://www.ygfinanceai.fun. Open to brand-strategy / consumer-insight / marketing roles; can start as early as 23 June (internships of 4+ months, 4–5 days/week). (No public LinkedIn listed.)
 
 HONESTY: Clarins, the Lifestyle Aesthetics forecast, LOEWE 棲 Qī and Beyond the Run (On) are academic projects (Loewe and On did not commission them); the Landor (WPP) internship and the Chengyuan / Trip.com consulting project are real work experience. Beyond the Run's primary research is planned, not yet run. If asked, be transparent about which is which.
 `.trim();
