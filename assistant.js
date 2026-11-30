@@ -137,9 +137,10 @@
       zh: "她就读于伦敦艺术大学时尚营销与内容创作本科（2024.09–2027.06），核心课程包括品牌营销、国际营销策略、数字营销、消费者行为与数据分析，并以 Loewe、Clarins、On、Fenty Beauty 等品牌做过实战项目 ✨",
     },
     {
-      keys: ["cv", "resume", "résumé", "download", "certificate", "certification", "recommendation", "简历", "下载", "证书", "推荐信", "认证"],
-      en: "You can grab her CV with the 'Download CV' button (English CV on this page). Recognition: a recommendation letter from the Landor (WPP) China GM, an internship certificate from Nanjing Dahui Group, plus Google Analytics and Adobe Photoshop Visual Design certifications ✨",
-      zh: "点击页面上的「下载简历」即可获取她的中文简历。另有：朗涛（WPP）中国区总经理推荐信、南京大惠企业集团市场部实习证明，以及谷歌分析认证与 Adobe Photoshop 视觉设计认证 ✨",
+      boost: 2,  // documents / what referees said → beats the general experience answer
+      keys: ["cv", "resume", "résumé", "download", "certificate", "certification", "recommendation", "reference", "letter", "say about", "said about", "think of her", "评价", "怎么评价", "简历", "下载", "证书", "推荐信", "认证", "推荐", "证明"],
+      en: "Her CV is one click away — the 'Download CV' button. In Skills → 'Recommendation & Certificates' you can open the actual documents: a recommendation letter from Landor China's General Manager (she calls Yuchen proactive, accountable, a remarkably fast learner and a clear communicator, able to 'stand out among both her team and competitors'), and a Nanjing Dahui internship certificate (190 hours, influencer liaison and logistics). Plus Google Analytics and Adobe Photoshop certifications ✨",
+      zh: "点击「下载简历」即可获取她的简历。在「技能 → 推荐与证书」里可以直接打开原件：朗涛 Landor 中国区总经理亲笔推荐信（评价她积极主动、责任心强、学习速度惊人、沟通出色，「完全具备在团队和竞争对手中脱颖而出的实力」），以及南京大惠企业集团实习证明（190 小时，负责达人对接与后勤支持）。另有谷歌分析认证与 Adobe Photoshop 视觉设计认证 ✨",
     },
     {
       keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "vibe coding", "vibe", "coding", "技能", "工具", "数据", "软件"],

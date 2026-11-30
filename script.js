@@ -51,8 +51,11 @@ const I18N = {
     "skills.design": "Design & presentation", "skills.designList": "PowerPoint · Adobe Photoshop · Canva",
     "skills.lang": "Languages", "skills.langList": "English (fluent, written & spoken) · Chinese (native)",
     "skills.recognition": "Recommendation & Certificates",
-    "skills.rec1": "Recommendation letter — Landor (WPP) China GM",
-    "skills.rec2": "Internship certificate — Nanjing Dahui Enterprise Group (Marketing)",
+    "docs.landor.kind": "Recommendation letter", "docs.landor.title": "Landor (WPP) · China General Manager", "docs.landor.meta": "Aug 2025 · EN / 中文",
+    "docs.dahui.kind": "Internship certificate", "docs.dahui.title": "Nanjing Dahui Enterprise Group", "docs.dahui.meta": "Jul–Aug 2024 · 190 hours",
+    "docs.view": "View", "docs.certified": "Certified",
+    "docs.note": "Personal email addresses are redacted for privacy. Full originals available on request.",
+    "docs.landor.full": "Recommendation letter — Landor (WPP), China General Manager", "docs.dahui.full": "Internship certificate — Nanjing Dahui Enterprise Group",
     "skills.rec3": "Google Analytics Certification",
     "skills.rec4": "Adobe Photoshop Visual Design Certification",
 
@@ -111,8 +114,11 @@ const I18N = {
     "skills.design": "设计与演示", "skills.designList": "PowerPoint · Adobe Photoshop · 可画 Canva",
     "skills.lang": "语言", "skills.langList": "英语（书面与口语流利）· 中文（母语）",
     "skills.recognition": "推荐与证书",
-    "skills.rec1": "朗涛（WPP 集团）中国区总经理推荐信",
-    "skills.rec2": "南京大惠企业集团市场部实习证明",
+    "docs.landor.kind": "推荐信", "docs.landor.title": "朗涛 Landor（WPP）· 中国区总经理", "docs.landor.meta": "2025年8月 · 中文 / EN",
+    "docs.dahui.kind": "实习证明", "docs.dahui.title": "南京大惠企业集团", "docs.dahui.meta": "2024年7–8月 · 190 小时",
+    "docs.view": "查看", "docs.certified": "已认证",
+    "docs.note": "为保护隐私，个人邮箱已遮盖；如需原件可另行提供。",
+    "docs.landor.full": "推荐信 — 朗涛 Landor（WPP）中国区总经理", "docs.dahui.full": "实习证明 — 南京大惠企业集团",
     "skills.rec3": "谷歌分析认证（Google Analytics）",
     "skills.rec4": "Adobe Photoshop 视觉设计认证",
 
@@ -299,6 +305,11 @@ function applyLang(lang){
   document.querySelectorAll("a[data-cv]").forEach(a => {
     a.setAttribute("href", cv.href);
     a.setAttribute("download", cv.name);
+  });
+
+  // document thumbnails follow the page language where both versions exist
+  document.querySelectorAll("img[data-thumb-en]").forEach(img => {
+    img.src = img.getAttribute(lang === "zh" ? "data-thumb-zh" : "data-thumb-en");
   });
 
   // toggle visual state
@@ -528,3 +539,41 @@ applyLang("zh");
 observeReveals();
 syncAboutPortrait();
 
+
+/* ---------- 10 · DOCUMENT VIEWER (recommendation letter & certificate) ---------- */
+const DOCS = {
+  landor: { pages: { en: "assets/docs/landor-recommendation-en.jpg", zh: "assets/docs/landor-recommendation-zh.jpg" } },
+  dahui:  { pages: { both: "assets/docs/dahui-internship-certificate.jpg" } }
+};
+(() => {
+  const dlg = document.getElementById("docViewer");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  const img = document.getElementById("docViewerImg");
+  const title = document.getElementById("docViewerTitle");
+  const note = document.getElementById("docViewerNote");
+  const tabs = document.getElementById("docViewerTabs");
+  let current = null, opener = null;
+
+  function show(page){
+    const pages = DOCS[current].pages;
+    const key = pages[page] ? page : Object.keys(pages)[0];
+    img.src = pages[key];
+    img.alt = title.textContent;
+    tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.page === key)));
+  }
+  function open(id, from){
+    current = id; opener = from;
+    title.textContent = I18N[currentLang]["docs." + id + ".full"];
+    note.textContent = I18N[currentLang]["docs.note"];
+    tabs.hidden = !(DOCS[id].pages.en && DOCS[id].pages.zh);
+    show(currentLang);
+    dlg.showModal();
+    dlg.querySelector(".doc-viewer__body").scrollTop = 0;
+  }
+  document.querySelectorAll(".doc-card[data-doc]").forEach(btn =>
+    btn.addEventListener("click", () => open(btn.dataset.doc, btn)));
+  tabs.addEventListener("click", e => { const b = e.target.closest("button[data-page]"); if (b) show(b.dataset.page); });
+  document.getElementById("docViewerClose").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });   // click on backdrop
+  dlg.addEventListener("close", () => { if (opener) opener.focus(); });
+})();

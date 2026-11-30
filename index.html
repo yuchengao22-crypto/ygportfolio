@@ -257,11 +257,26 @@
         <div class="reveal">
           <p class="section-index" aria-hidden="true">&nbsp;</p>
           <h2 class="section-title" data-i18n="skills.recognition">Recommendation & Certificates</h2>
+          <!-- Documents: click a card to open the full letter / certificate -->
+          <div class="docs">
+            <button class="doc-card" type="button" data-doc="landor" aria-haspopup="dialog">
+              <span class="doc-card__paper"><img src="assets/docs/landor-recommendation-zh-thumb.jpg" data-thumb-en="assets/docs/landor-recommendation-en-thumb.jpg" data-thumb-zh="assets/docs/landor-recommendation-zh-thumb.jpg" alt="" loading="lazy" /></span>
+              <span class="doc-card__kind" data-i18n="docs.landor.kind">Recommendation letter</span>
+              <span class="doc-card__title" data-i18n="docs.landor.title">Landor (WPP) · China General Manager</span>
+              <span class="doc-card__meta" data-i18n="docs.landor.meta">Aug 2025 · EN / 中文</span>
+              <span class="doc-card__cta"><span data-i18n="docs.view">View</span> ↗</span>
+            </button>
+            <button class="doc-card" type="button" data-doc="dahui" aria-haspopup="dialog">
+              <span class="doc-card__paper"><img src="assets/docs/dahui-internship-certificate-thumb.jpg" alt="" loading="lazy" /></span>
+              <span class="doc-card__kind" data-i18n="docs.dahui.kind">Internship certificate</span>
+              <span class="doc-card__title" data-i18n="docs.dahui.title">Nanjing Dahui Enterprise Group</span>
+              <span class="doc-card__meta" data-i18n="docs.dahui.meta">Jul–Aug 2024 · 190 hours</span>
+              <span class="doc-card__cta"><span data-i18n="docs.view">View</span> ↗</span>
+            </button>
+          </div>
           <ul class="recognition">
-            <li data-i18n="skills.rec1">Recommendation letter — Landor (WPP) China GM</li>
-            <li data-i18n="skills.rec2">Internship certificate — Nanjing Dahui Enterprise Group (Marketing)</li>
-            <li data-i18n="skills.rec3">Google Analytics Certification</li>
-            <li data-i18n="skills.rec4">Adobe Photoshop Visual Design Certification</li>
+            <li><span data-i18n="skills.rec3">Google Analytics Certification</span><span class="recognition__tag" data-i18n="docs.certified">Certified</span></li>
+            <li><span data-i18n="skills.rec4">Adobe Photoshop Visual Design Certification</span><span class="recognition__tag" data-i18n="docs.certified">Certified</span></li>
           </ul>
         </div>
       </div>
@@ -306,6 +321,20 @@
       </div>
     </div>
   </div>
+
+  <!-- ============ DOCUMENT VIEWER (letters & certificates) ============ -->
+  <dialog class="doc-viewer" id="docViewer" aria-labelledby="docViewerTitle">
+    <div class="doc-viewer__bar">
+      <h3 class="doc-viewer__title" id="docViewerTitle"></h3>
+      <div class="doc-viewer__tabs" id="docViewerTabs" role="group" aria-label="Language">
+        <button type="button" data-page="en">English</button>
+        <button type="button" data-page="zh">中文</button>
+      </div>
+      <button type="button" class="doc-viewer__close" id="docViewerClose" aria-label="Close">✕</button>
+    </div>
+    <div class="doc-viewer__body"><img id="docViewerImg" alt="" /></div>
+    <p class="doc-viewer__note" id="docViewerNote"></p>
+  </dialog>
 
   <script src="script.js"></script>
 
