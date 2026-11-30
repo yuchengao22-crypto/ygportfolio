@@ -32,7 +32,7 @@ const I18N = {
     "strengths.p2.title": "Brand Strategy", "strengths.p2.body": "Positioning, competitive audit, campaign architecture and funnel design.",
     "strengths.p2.proof": "Landor payments audit adopted into a client's 2026 brand strategy.",
     "strengths.p3.title": "Content & Culture", "strengths.p3.body": "Trend forecasting, content and IP creative.",
-    "strengths.p3.proof": "STEPIC trend forecast; 绿马 × 携程 IP pitch.",
+    "strengths.p3.proof": "STEPIC trend forecast; LOEWE 棲 Qī collection concept.",
     "strengths.p4.title": "AI & Intelligent Marketing",
     "strengths.p4.body": "Practical, hands-on command of AI tools (Claude, ChatGPT) to accelerate research, synthesis and reporting — plus a working grasp of AI-driven, intelligent-terminal marketing: smart-channel content and multi-platform KOL distribution.",
     "strengths.p4.proof": "AI-accelerated audits at Landor (WPP); multi-platform KOL marketing on Douyin / Kuaishou / RED.",
@@ -88,7 +88,7 @@ const I18N = {
     "strengths.p2.title": "品牌策略", "strengths.p2.body": "定位、竞品审计、传播架构与漏斗设计。",
     "strengths.p2.proof": "Landor 支付行业审计被客户纳入2026品牌策略。",
     "strengths.p3.title": "内容与文化", "strengths.p3.body": "趋势预测、内容与IP创意。",
-    "strengths.p3.proof": "STEPIC 趋势预测；绿马 × 携程 IP 提案。",
+    "strengths.p3.proof": "STEPIC 趋势预测；LOEWE 棲 Qī 系列概念。",
     "strengths.p4.title": "AI 与智能营销",
     "strengths.p4.body": "扎实的 AI 工具实战能力（Claude、ChatGPT），用于加速研究、整合与报告产出；并理解与实践 AI 驱动的智能终端营销——智能渠道内容与多平台达人分发。",
     "strengths.p4.proof": "Landor（WPP）AI 加速竞品审计；抖音 / 快手 / 小红书多平台达人营销。",
@@ -148,26 +148,26 @@ const PROJECTS = [
     proves: { en: "Strategic foresight, cultural analysis, research design and China⇄West translation — a senior-flavoured skill rare in juniors.", zh: "战略前瞻、文化分析、研究设计与中西转译——一项在初级人才中罕见的资深技能。" }
   },
   {
-    slug: "lvma-ctrip", slides: 13,
-    tag: { en: "Self-initiated · Creative pitch · Travel × Culture", zh: "自发项目 · 创意提案 · 旅行 × 文化" },
-    title: { en: "绿马 × 携程 — IP-Collaboration Pitch", zh: "绿马 × 携程 — IP 联名提案" },
-    result: { en: "Dual-route IP concept tying culture, commerce and SDGs.", zh: "双路线IP概念，连接文化、商业与可持续发展目标。" },
-    background: { en: "Travel demand is shifting from sightseeing to emotional and cultural experience, yet no product fuses 'emotional healing + cultural heritage'.", zh: "旅行需求正从观光转向情绪与文化体验，但市场尚无\"情绪疗愈＋文化传承\"的融合产品。" },
-    objective: { en: "Design an IP collaboration that fills that emotional-value gap and gives Ctrip a differentiated market position.", zh: "设计一个填补情绪价值空白、并为携程带来差异化市场定位的IP联名。" },
-    contribution: { en: "I built the brand-fit rationale (绿马: safety, companionship, cultural symbiosis); a festival emotion calendar; two customer routes — parent-child 'Little Guardian' and high-net-worth 'Zen art healing'; 非遗 craft workshops; an in-app 'Guardian Zone'; a KOL/UGC distribution matrix; and alignment to UN SDGs 4 / 8 / 11 / 17.", zh: "我构建了品牌契合论证（绿马：平安、陪伴、文化共生）；节日情绪日历；两条客群路线——亲子\"小骑士\"与高净值\"禅意艺境\"；非遗工坊；App内\"绿马守护专区\"；KOL/UGC传播矩阵；并对接联合国SDG 4 / 8 / 11 / 17。" },
-    outcome: { en: "A complete, pitch-ready concept spanning brand strategy, customer segmentation, product, channel and social impact.", zh: "一份完整、可路演的方案，涵盖品牌策略、客群细分、产品、渠道与社会价值。" },
-    proves: { en: "Creative strategy and integrated thinking — I can build the pitch, segment the audience and tie it to commercial and ESG goals.", zh: "创意策略与整合思维——我能搭建提案、细分受众，并将其与商业及ESG目标绑定。" }
+    slug: "loewe-qi", slides: 16,
+    tag: { en: "Academic project · Futures & innovation · Luxury × Chinese craft", zh: "学术项目 · 未来与创新 · 奢侈品 × 中国非遗" },
+    title: { en: "LOEWE 棲 Qī — The Eastern Everyday", zh: "LOEWE 棲 Qī — 东方日常" },
+    result: { en: "A 衣食住行 collection co-created with Chinese intangible-craft (非遗) bearers — Loewe's untapped white space.", zh: "与非遗传承人共创的「衣食住行」系列——Loewe 尚未占领的市场空白。" },
+    background: { en: "Building on my Chinese Lifestyle Aesthetics forecast: younger consumers now value authenticity and emotional fulfilment over status, and TikTok's #chinamaxxing has passed 4bn+ views. Loewe owns 'craft as culture' and works with Spanish, Japanese and Korean craft — but never Chinese 非遗.", zh: "延续我的《中式生活美学》趋势预测：年轻消费者更看重真实与情绪满足而非身份象征，TikTok #chinamaxxing 话题播放已超 40 亿。Loewe 以「工艺即文化」为核心，合作过西班牙、日本、韩国工艺——却从未涉足中国非遗。" },
+    objective: { en: "Turn the shift 'from ownership to feeling' into a commercially viable innovation for a real luxury house, without falling into surface chinoiserie.", zh: "把「从占有到感受」的转变，落地为一个真实奢侈品牌可商业化的创新，同时避免流于表面的中国风。" },
+    contribution: { en: "I mapped the brand landscape to find Loewe's white space, validated the fit with a consumer trend canvas (UK Gen Z / young millennials, 19–30), and designed 棲 Qī — one collection across 衣食住行: kesi and chǎosè linen ready-to-wear, celadon and jianzhan tea objects, Song-Zen home pieces, and a hero Xiangyunsha × leather bag. I built a co-creation model (credited artisans, a Maker's Passport, royalties and Foundation funding for endangered crafts), a three-stage funnel (craft films via KOC/KOL → a London Zen tea pop-up → VIC artisan retreats), a price ladder and KPIs, plus AI-assisted mock-ups.", zh: "我梳理品牌格局找到 Loewe 的市场空白，用消费者趋势画布验证契合度（英国 19–30 岁 Z 世代/年轻千禧一代），并设计了覆盖「衣食住行」的 棲 Qī 系列：缂丝与炒色亚麻成衣、龙泉青瓷与建盏茶器、宋式禅意家居，以及主打的香云纱 × 皮革手袋。我搭建了共创模式（署名传承人、「匠人护照」、版税与基金会资助濒危工艺）、三段式漏斗（KOC/KOL 工艺纪录片 → 伦敦禅意茶艺快闪 → VIC 匠人之旅）、价格阶梯与 KPI，并用 AI 制作了概念效果图。" },
+    outcome: { en: "A complete, pitch-ready concept: 'Not what luxury is — how luxury feels.' Positioned as co-creation, not appropriation, with sustainability built into the craft (SDG 12) and risks mapped to mitigations.", zh: "一份完整、可路演的概念方案：「不是奢侈是什么，而是奢侈如何被感受」。以共创而非挪用为定位，可持续性内生于工艺本身（SDG 12），并对风险逐一给出应对。" },
+    proves: { en: "Luxury brand strategy, cultural translation between China and the West, product and experience innovation, and responsible creative thinking — directly relevant to luxury and lifestyle brand roles.", zh: "奢侈品品牌策略、中西文化转译、产品与体验创新，以及负责任的创意思维——与奢侈品及生活方式品牌岗位高度相关。" }
   },
   {
-    slug: "webl", slides: 28,
-    tag: { en: "Real placement · Commercial real-estate marketing", zh: "真实实践 · 商业地产营销" },
-    title: { en: "WEBL — New-Media Content Ops (Nanjing)", zh: "WEBL — 新媒体内容运营（南京）" },
-    result: { en: "Festival content calendars driving off-peak footfall.", zh: "节庆内容日历，拉动淡季客流。" },
-    background: { en: "A placement running new-media content for IST Aishang Tiandi, a lifestyle shopping mall in Nanjing.", zh: "为南京生活方式购物中心 IST 爱尚天地运营新媒体内容的实习。" },
-    objective: { en: "Sustain online engagement and offline footfall through off-peak periods.", zh: "在淡季维持线上互动与线下客流。" },
-    contribution: { en: "I built monthly content calendars tied to festivals and campaigns, amplified tenant promotions across the mall's channels, and supported both online engagement and offline footfall — closing with a SWOT and reflection.", zh: "我搭建了结合节庆与活动的月度内容日历，在商场各渠道放大商户促销，带动线上互动与线下客流，并以 SWOT 与复盘收尾。" },
-    outcome: { en: "Festival content calendars that drove off-peak footfall and lifted tenant visibility.", zh: "节庆内容日历拉动了淡季客流，并提升了商户曝光。" },
-    proves: { en: "Applied content operations and commercial marketing in a real placement.", zh: "在真实实习中落地的内容运营与商业营销能力。" }
+    slug: "on-beyond-the-run", slides: 12,
+    tag: { en: "Academic project · Marketing development plan · Sportswear", zh: "学术项目 · 营销发展计划 · 运动品牌" },
+    title: { en: "Beyond the Run — On's Move into Football", zh: "Beyond the Run — On 进军足球" },
+    result: { en: "A research-led plan for how a running-born challenger earns football credibility with UK Gen Z — beyond a star signing.", zh: "一份以研究为驱动的计划：跑步起家的挑战者品牌，如何在明星代言之外，赢得英国 Z 世代的足球公信力。" },
+    background: { en: "In September 2026 Mbappé left Nike for On, Thierry Henry became director of football, and On named football a growth sport — yet 82.9% of World Cup 2026 players wore Nike or Adidas, and On's first boots won't reach retail until 2027.", zh: "2026 年 9 月，姆巴佩离开耐克加盟 On，亨利出任足球总监，On 将足球列为增长品类——但 2026 世界杯 82.9% 的球员穿耐克或阿迪达斯，而 On 的首款球鞋要到 2027 年才上市。" },
+    objective: { en: "Build a marketing development plan that grows On's football credibility and loyalty among UK Gen Z of all genders who play or follow football, ahead of the 2027 boot launch.", zh: "制定营销发展计划，在 2027 年球鞋上市前，提升 On 在踢球或关注足球的英国 Z 世代（不分性别）中的足球公信力与忠诚度。" },
+    contribution: { en: "I framed the move with the Ansoff matrix and brand-extension, celebrity-endorsement and brand-equity theory; ran a store visit at On's Regent Street flagship, including a retail-team interview; mapped brand activity, consumer insight and market data in a Venn diagram to locate the research gap; and designed a mixed-methods study — a 40+ respondent Gen Z questionnaire plus semi-structured interviews with industry professionals — with a full research-design matrix, ethics and consent plan.", zh: "我用安索夫矩阵及品牌延伸、名人代言、品牌资产理论界定这一战略动作；实地考察 On 摄政街旗舰店并访谈零售团队；用韦恩图交叉品牌动作、消费者洞察与市场数据，定位研究空白；并设计了混合研究方法——40+ 份 Z 世代问卷加行业人士半结构化访谈——附完整研究设计矩阵与伦理、知情同意方案。" },
+    outcome: { en: "A clear research gap and plan: a star's equity is borrowed, not owned — so the question is how credibility is earned from the pitch up. Fieldwork with UK Gen Z players and fans is planned for Jan–Feb 2027.", zh: "明确的研究空白与计划：明星的品牌资产是借来的，而非自有——关键在于如何从球场开始赢得信任。面向英国 Z 世代球员与球迷的实地调研计划于 2027 年 1–2 月开展。" },
+    proves: { en: "Strategic framing, research design and evidence-led marketing planning for a live, real-world brand move — relevant to sportswear, marketing and consumer-insight roles.", zh: "针对真实、正在发生的品牌动作，进行战略框定、研究设计与以证据为基础的营销规划——与运动品牌、市场营销及消费者洞察岗位高度相关。" }
   }
 ];
 

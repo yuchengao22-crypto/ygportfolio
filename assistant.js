@@ -56,8 +56,8 @@
   const LOCAL_QA = [
     {
       keys: ["strong", "best", "most success", "successful", "favourite", "favorite", "impressive", "stand out", "最强", "最厉害", "最成功", "最好", "最出色", "最喜欢", "厉害", "最突出"],
-      en: "Depends on the angle ✨ For data & research it's the Clarins strategy (a real 69-respondent study + full TOFU/MOFU/BOFU funnel) and her Landor (WPP) audit (quantitative gap analysis + heatmaps). For foresight, the Chinese Lifestyle Aesthetics 2035 forecast (STEPIC). For creative planning, the 绿马 × 携程 IP pitch. For real impact, Landor — her audit was adopted into the client's 2026 brand strategy. Which angle matters most to you?",
-      zh: "要看哪个方面哦 ✨ 论分析与研究，是 Clarins 策略（真实 69 人调研＋完整 TOFU/MOFU/BOFU 漏斗）和她在朗涛 Landor（WPP）的竞品审计（定量差距分析＋热力图）；论前瞻预测，是《中式生活美学》2035 趋势预测（STEPIC）；论创意策划，是 绿马 × 携程 IP 提案；论真实影响，是朗涛——她的审计被客户采纳进 2026 品牌策略。你更看重哪个方面呢？",
+      en: "Depends on the angle ✨ For data & research it's the Clarins strategy (a real 69-respondent study + full TOFU/MOFU/BOFU funnel) and her Landor (WPP) audit (quantitative gap analysis + heatmaps). For foresight, the Chinese Lifestyle Aesthetics 2035 forecast (STEPIC). For creative innovation, the LOEWE 棲 Qī collection concept; for research design, Beyond the Run (On's move into football). For real impact, Landor — her audit was adopted into the client's 2026 brand strategy. Which angle matters most to you?",
+      zh: "要看哪个方面哦 ✨ 论分析与研究，是 Clarins 策略（真实 69 人调研＋完整 TOFU/MOFU/BOFU 漏斗）和她在朗涛 Landor（WPP）的竞品审计（定量差距分析＋热力图）；论前瞻预测，是《中式生活美学》2035 趋势预测（STEPIC）；论创意创新，是 LOEWE 棲 Qī 系列概念；论研究设计，是 Beyond the Run（On 进军足球）；论真实影响，是朗涛——她的审计被客户采纳进 2026 品牌策略。你更看重哪个方面呢？",
     },
     {
       keys: ["available", "availab", "hire", "hiring", "join", "start date", "looking for a", "找工作", "在找", "工作吗", "入职", "可入职", "什么时候", "求职", "机会", "招"],
@@ -86,8 +86,8 @@
     },
     {
       keys: ["project", "portfolio", "case stud", "her work", "what work", "作品", "项目", "案例", "做过", "成果"],
-      en: "Four featured projects ✨ 1) Clarins — China content-marketing strategy (69-respondent study → TOFU/MOFU/BOFU funnel); 2) The Rise of Chinese Lifestyle Aesthetics — a 2035 trend forecast; 3) 绿马 × 携程 — an IP-collaboration pitch; 4) WEBL — new-media content ops driving mall footfall. Want details on any one?",
-      zh: "四个精选项目 ✨ 1）Clarins 中国内容营销策略（69 人调研 → TOFU/MOFU/BOFU 漏斗）；2）《中式生活美学的崛起》2035 趋势预测；3）绿马 × 携程 IP 联名提案；4）WEBL 新媒体内容运营（拉动商场客流）。想了解哪一个的细节？",
+      en: "Four featured projects ✨ 1) Clarins — China content-marketing strategy (69-respondent study → TOFU/MOFU/BOFU funnel); 2) The Rise of Chinese Lifestyle Aesthetics — a 2035 trend forecast; 3) LOEWE 棲 Qī — a 衣食住行 collection co-created with Chinese 非遗 artisans; 4) Beyond the Run — a marketing development plan for On's move into football with UK Gen Z. Want details on any one?",
+      zh: "四个精选项目 ✨ 1）Clarins 中国内容营销策略（69 人调研 → TOFU/MOFU/BOFU 漏斗）；2）《中式生活美学的崛起》2035 趋势预测；3）LOEWE 棲 Qī——与非遗匠人共创的「衣食住行」系列概念；4）Beyond the Run——On 进军足球、面向英国 Z 世代的营销发展计划。想了解哪一个的细节？",
     },
     {
       keys: ["clarins", "娇韵诗"],
@@ -100,14 +100,14 @@
       zh: "《中式生活美学的崛起》趋势预测（课程项目）。STEPIC 分析＋网络民族志（Reddit/Threads/小红书/TikTok）＋2035 情景。论点：中式生活美学（茶道、康养、慢生活）成为新兴奢侈——‘参与重于拥有’。",
     },
     {
-      keys: ["绿马", "携程", "ctrip", "ip", "travel", "旅行", "联名"],
-      en: "绿马 × 携程 (Ctrip) — a self-initiated IP-collaboration pitch. Brand-fit rationale, a festival emotion calendar, dual customer routes (parent-child 'Little Guardian' + high-net-worth 'Zen art healing'), 非遗 workshops, an in-app 'Guardian Zone', a KOL/UGC matrix, aligned to UN SDGs 4/8/11/17. A complete, pitch-ready concept.",
-      zh: "绿马 × 携程——自发的 IP 联名提案。含品牌契合论证、节日情绪日历、双客群路线（亲子‘小骑士’＋高净值‘禅意艺境’）、非遗工坊、App‘绿马守护专区’、KOL/UGC 矩阵，并对接联合国 SDG 4/8/11/17。一份完整、可路演的方案。",
+      keys: ["loewe", "罗意威", "棲", "luxury", "奢侈", "非遗", "craft", "工艺", "xiangyunsha", "香云纱"],
+      en: "LOEWE 棲 Qī — The Eastern Everyday (academic, building on her Lifestyle Aesthetics forecast). A 衣食住行 collection co-created with Chinese 非遗 artisans — kesi ready-to-wear, celadon tea objects, Song-Zen home pieces and a hero Xiangyunsha × leather bag — with a co-creation model (credited makers, royalties), a London Zen tea pop-up and VIC artisan retreats. 'Not what luxury is — how luxury feels.'",
+      zh: "LOEWE 棲 Qī——东方日常（课程项目，延续她的《中式生活美学》预测）。与非遗匠人共创的「衣食住行」系列——缂丝成衣、青瓷茶器、宋式禅意家居，以及主打的香云纱 × 皮革手袋——配套共创模式（署名匠人、版税分成）、伦敦禅意茶艺快闪与 VIC 匠人之旅。「不是奢侈是什么，而是奢侈如何被感受。」",
     },
     {
-      keys: ["webl", "mall", "footfall", "nanjing", "real estate", "商场", "客流", "南京", "地产"],
-      en: "WEBL — New-Media Content Ops at IST Aishang Tiandi mall, Nanjing (a real placement). She built monthly festival content calendars, amplified tenant promotions, and drove off-peak footfall, closing with a SWOT + reflection.",
-      zh: "WEBL——南京 IST 爱尚天地商场新媒体内容运营（真实实习）。她搭建月度节庆内容日历、放大商户促销、拉动淡季客流，并以 SWOT 与复盘收尾。",
+      keys: ["beyond the run", "on running", "football", "soccer", "sportswear", "mbapp", "足球", "运动品牌", "昂跑"],
+      en: "Beyond the Run — a marketing development plan (academic) for On's move from running into football after signing Mbappé. She used Ansoff and brand-extension theory, visited On's Regent Street flagship, mapped the gap in a Venn diagram, and designed a mixed-methods study (40+ UK Gen Z questionnaire + industry interviews, planned for early 2027). Insight: a star's equity is borrowed, not owned — credibility must be earned from the pitch up.",
+      zh: "Beyond the Run——On 签下姆巴佩、从跑步进军足球的营销发展计划（课程项目）。她运用安索夫矩阵与品牌延伸理论，实地考察 On 摄政街旗舰店，用韦恩图定位空白，并设计了混合研究方法（40+ 份英国 Z 世代问卷＋行业访谈，计划 2027 年初开展）。洞察：明星的品牌资产是借来的，信任必须从球场赢得。",
     },
     {
       keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "技能", "工具", "数据", "软件"],

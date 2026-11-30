@@ -4,8 +4,8 @@ ALREADY WIRED IN
   portrait.jpg                     ← your studio headshot (About section). Done.
   work/clarins/slides/             ← 33 slides rendered from your Clarins PDF
   work/lifestyle/slides/           ← 23 slides from the Lifestyle Aesthetics PDF
-  work/webl/slides/                ← 28 slides from the WEBL PDF
-  work/lvma-ctrip/slides/          ← 13 slides from the 绿马 × 携程 PowerPoint
+  work/loewe-qi/slides/            ← 16 slides from the LOEWE 棲 Qī (Futures & Innovation E2) PDF
+  work/on-beyond-the-run/slides/   ← 12 slides from the Beyond the Run (On × football) PDF
   work/<slug>/cover.jpg            ← each project's first slide, used as the work-grid cover
 
   The decks are viewable directly in each project's pop-up (an in-page slide viewer:
