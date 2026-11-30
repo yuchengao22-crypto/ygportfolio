@@ -61,7 +61,7 @@
     },
     {
       keys: ["available", "availab", "hire", "hiring", "join", "start date", "looking for a", "找工作", "在找", "工作吗", "入职", "可入职", "什么时候", "求职", "机会", "招"],
-      en: "Yes — she's open to brand-strategy, consumer-insight and marketing roles, available from 23 June. Easiest way to reach her: gaoyuchen2022uk@163.com or yuchengao22@gmail.com (WeChat: yuchen_L2827) ✨",
+      en: "Yes — she's open to brand-strategy, consumer-insight and marketing roles, available from 23 June. Easiest way to reach her: gaoyuchen2022uk@163.com or yuchengao22@gmail.com ✨",
       zh: "在的～她正在寻找品牌策略、消费者洞察与市场营销相关的机会，最早 6 月 23 日可入职。联系方式：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com（微信：yuchen_L2827）✨",
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       keys: ["contact", "reach", "email", "e-mail", "wechat", "phone", "get in touch", "联系", "邮箱", "邮件", "微信", "电话", "怎么找", "怎么联系"],
-      en: "Easiest is email: gaoyuchen2022uk@163.com or yuchengao22@gmail.com. Also WeChat yuchen_L2827 / phone +86 158 9597 2827. She's available from 23 June ✨",
+      en: "Easiest is email: gaoyuchen2022uk@163.com or yuchengao22@gmail.com. She's available from 23 June ✨",
       zh: "最方便是邮箱：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com；也可微信 yuchen_L2827 / 电话 +86 158 9597 2827。最早 6 月 23 日可入职 ✨",
     },
     {

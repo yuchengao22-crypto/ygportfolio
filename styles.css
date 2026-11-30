@@ -502,6 +502,7 @@ a.contact__link::after{ content: ""; position: absolute; left: 0; bottom: -2px; 
 a.contact__link:hover{ color: var(--accent); }
 a.contact__link:hover::after{ width: 100%; }
 .contact__sep{ color: var(--muted); }
+html[lang="en"] [data-zh-only]{ display: none; }  /* WeChat + phone shown on the Chinese page only */
 
 /* ============================================================
    SOFT GRADIENT-MESH ACCENTS
