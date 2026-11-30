@@ -41,6 +41,10 @@ const I18N = {
 
     "experience.title": "Experience",
 
+    "term.titleA": "A Term in", "term.titleB": "Frames",
+    "term.kicker": "UALCSSA · President · 2025 — Now",
+    "term.badge": "UALCSSA ✦ PRESIDENT ✦ 2025 — NOW ✦",
+
     "skills.title": "Skills",
     "skills.biz": "Business & Strategy", "skills.bizList": "Competitor analysis · Consumer insight · Market research · Strategic report writing · Brand positioning · Event planning & delivery · Business negotiation · Budget control · Cross-team coordination",
     "skills.data": "Data tools & models", "skills.dataList": "Excel (PivotTables / Lookup) · Power BI · Tableau · SQL · ChatGPT / Claude",
@@ -96,6 +100,10 @@ const I18N = {
     "work.title": "精选作品", "work.count": "4 个项目",
 
     "experience.title": "经历",
+
+    "term.titleA": "任期", "term.titleB": "剪影",
+    "term.kicker": "伦艺学联 · 主席任期 · 2025 — 至今",
+    "term.badge": "伦艺学联 ✦ 主席 ✦ 2025 — 至今 ✦",
 
     "skills.title": "技能",
     "skills.biz": "业务与战略", "skills.bizList": "竞品分析 · 消费者洞察 · 市场调研 · 战略报告撰写 · 品牌定位 · 活动策划与落地 · 商务谈判 · 预算管控 · 跨部门协调",

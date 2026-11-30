@@ -51,7 +51,7 @@ RECOGNITION: Recommendation letter from the Landor (WPP) China GM; internship ce
 
 CV DOWNLOAD: the site's Download CV button gives the English CV on the English page and the Chinese CV (高语辰_简历) on the Chinese page. Point visitors to that button if they ask for her CV / résumé.
 
-SITE: bilingual (EN / 中 toggle, top right). Sections: About, Capabilities, Selected Work (4 projects, each with a pop-up and full slide deck), Experience, Skills, Recommendation & Certificates, Contact.
+SITE: bilingual (EN / 中 toggle, top right). Sections: About, Capabilities, Selected Work (4 projects, each with a pop-up and full slide deck), Experience, 'A Term in Frames' / 任期剪影 (a photo collage of her UALCSSA presidency — the 未成之态 Under Perturbation exhibition opening she hosted, the 2025 International Art Scholars Conference in China (当下艺术学者交流研讨会), the UALCSSA art market, talks and screenings, 'If You Are the One' 非诚勿扰 with Imperial, and the UAL × UCL Halloween boat party on the Thames), Skills, Recommendation & Certificates, Contact.
 
 INTERESTS: Outside work she genuinely loves everyday life — especially cooking. She's meticulous about choosing the right cookware and ingredients and matching them to the occasion/scenario, and she enjoys designing small things that make life easier for the people around her. That instinct — pick the right tool for a real need and design around the person — is exactly how she approaches human-centred, AI-assisted ("design to help people") work, and it's the same thread that runs through the conversational AI agents she builds.
 
