@@ -310,10 +310,14 @@ function syncAboutPortrait(){
     portrait.style.width = ""; portrait.style.height = "";
     return;
   }
+  // Match the portrait's height to the text block, but cap its width so a long
+  // bio can't grow the photo → squeeze the text → grow the photo (runaway loop).
+  const grid = body.parentElement;
+  const maxW = Math.min(Math.round(grid.clientWidth * 0.4), 460);
   for (let i = 0; i < 3; i++){
-    const h = body.offsetHeight;
-    portrait.style.height = h + "px";
-    portrait.style.width = Math.round(h * 0.8) + "px";
+    const w = Math.min(Math.round(body.offsetHeight * 0.8), maxW);
+    portrait.style.width = w + "px";
+    portrait.style.height = Math.round(w * 1.25) + "px";
   }
 }
 

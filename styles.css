@@ -337,7 +337,7 @@ html[lang="zh"] .statement__line .serif{ font-style: normal; }
 .about__grid{
   display: flex;
   gap: clamp(2.5rem, 6vw, 6rem);
-  align-items: flex-start;
+  align-items: center;  /* if the text outgrows the capped portrait, centre the photo against it */
 }
 .about__portrait{ flex: 0 0 auto; }
 .about__body{ flex: 1 1 auto; min-width: 0; }
