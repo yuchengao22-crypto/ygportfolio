@@ -24,7 +24,7 @@
         "What are her hobbies?",
         "她会中文吗？",
       ],
-      error: "Oops, I'm a little tied up right now ✨ you can email Yuchen anytime at gaoyuchen2022uk@163.com.",
+      error: "Oops, I'm a little tied up right now ✨ you can email Yuchen anytime at gaoyuchen2022uk@163.com or yuchengao22@gmail.com.",
     },
     zh: {
       title: "高语辰的小助手",
@@ -42,7 +42,7 @@
         "她平时有什么爱好？",
         "Does she speak English?",
       ],
-      error: "哎呀，我这会儿有点忙不过来～你随时可以邮件高语辰：gaoyuchen2022uk@163.com ✨",
+      error: "哎呀，我这会儿有点忙不过来～你随时可以邮件高语辰：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com ✨",
     },
   };
 
@@ -66,8 +66,8 @@
     },
     {
       keys: ["what can she do", "what does she do", "capab", "good at", "strength", "specialis", "specializ", "能做什么", "会做什么", "能力", "擅长", "技能", "会什么", "能干"],
-      en: "She turns consumer & cultural insight into commercial strategy, across four areas ✨ Insight, Research & Data (surveys, netnography, Tableau/Power BI/SQL); Brand Strategy (positioning, competitive audit, funnels); Content & Culture (trend forecasting, IP creative); and AI & Intelligent Marketing (Claude/ChatGPT-accelerated research, multi-platform KOL). Bilingual EN/中文, bridging China and the West.",
-      zh: "她把消费者与文化洞察转化为商业策略，主要四个方面 ✨ 洞察·研究·数据（问卷、网络民族志、Tableau/Power BI/SQL）；品牌策略（定位、竞品审计、漏斗）；内容与文化（趋势预测、IP 创意）；AI 与智能营销（Claude/ChatGPT 加速研究、多平台达人）。中英双语，连接中西市场。",
+      en: "She turns consumer & cultural insight into commercial strategy, across four areas ✨ Insight, Research & Data (surveys, netnography, Tableau/Power BI/SQL); Brand Strategy (positioning, competitive audit, funnels); Content & Culture (trend forecasting, creative concepts like LOEWE 棲 Qī); and AI & Intelligent Marketing (Claude/ChatGPT-accelerated research, multi-platform KOL). Bilingual EN/中文, bridging China and the West.",
+      zh: "她把消费者与文化洞察转化为商业策略，主要四个方面 ✨ 洞察·研究·数据（问卷、网络民族志、Tableau/Power BI/SQL）；品牌策略（定位、竞品审计、漏斗）；内容与文化（趋势预测、LOEWE 棲 Qī 等创意概念）；AI 与智能营销（Claude/ChatGPT 加速研究、多平台达人）。中英双语，连接中西市场。",
     },
     {
       keys: ["chinese", "english", "mandarin", "language", "bilingual", "speak", "中文", "英文", "英语", "双语", "语言", "会说"],
@@ -90,24 +90,56 @@
       zh: "四个精选项目 ✨ 1）Clarins 中国内容营销策略（69 人调研 → TOFU/MOFU/BOFU 漏斗）；2）《中式生活美学的崛起》2035 趋势预测；3）LOEWE 棲 Qī——与非遗匠人共创的「衣食住行」系列概念；4）Beyond the Run——On 进军足球、面向英国 Z 世代的营销发展计划。想了解哪一个的细节？",
     },
     {
+      boost: 2,  // names a specific project / employer → beats generic matches
       keys: ["clarins", "娇韵诗"],
       en: "Clarins — China Content-Marketing Strategy (academic). She ran a real 69-respondent WeChat survey + secondary research, built personas and a content audit, and designed a full TOFU/MOFU/BOFU funnel. Key insight: Gen X women discover on Douyin (84.1%) but buy offline, and hero anti-ageing lines were under-promoted.",
       zh: "Clarins 中国内容营销策略（课程项目）。她做了真实的 69 人微信问卷＋二手研究，搭建用户画像与内容审计，并设计了完整的 TOFU/MOFU/BOFU 漏斗。关键洞察：X 世代女性在抖音种草（84.1%）但线下购买，明星抗老线宣传不足。",
     },
     {
+      boost: 2,  // names a specific project / employer → beats generic matches
       keys: ["lifestyle", "aesthetic", "forecast", "trend", "2035", "stepic", "生活美学", "趋势", "预测", "前瞻"],
       en: "The Rise of Chinese Lifestyle Aesthetics — a trend forecast (academic). STEPIC analysis + netnography (Reddit/Threads/Xiaohongshu/TikTok) + a 2035 scenario. Thesis: Chinese lifestyle aesthetics (tea ritual, wellness, slow living) as emerging luxury — 'participation over ownership.'",
       zh: "《中式生活美学的崛起》趋势预测（课程项目）。STEPIC 分析＋网络民族志（Reddit/Threads/小红书/TikTok）＋2035 情景。论点：中式生活美学（茶道、康养、慢生活）成为新兴奢侈——‘参与重于拥有’。",
     },
     {
+      boost: 2,  // names a specific project / employer → beats generic matches
       keys: ["loewe", "罗意威", "棲", "luxury", "奢侈", "非遗", "craft", "工艺", "xiangyunsha", "香云纱"],
       en: "LOEWE 棲 Qī — The Eastern Everyday (academic, building on her Lifestyle Aesthetics forecast). A 衣食住行 collection co-created with Chinese 非遗 artisans — kesi ready-to-wear, celadon tea objects, Song-Zen home pieces and a hero Xiangyunsha × leather bag — with a co-creation model (credited makers, royalties), a London Zen tea pop-up and VIC artisan retreats. 'Not what luxury is — how luxury feels.'",
       zh: "LOEWE 棲 Qī——东方日常（课程项目，延续她的《中式生活美学》预测）。与非遗匠人共创的「衣食住行」系列——缂丝成衣、青瓷茶器、宋式禅意家居，以及主打的香云纱 × 皮革手袋——配套共创模式（署名匠人、版税分成）、伦敦禅意茶艺快闪与 VIC 匠人之旅。「不是奢侈是什么，而是奢侈如何被感受。」",
     },
     {
+      boost: 2,  // names a specific project / employer → beats generic matches
       keys: ["beyond the run", "on running", "football", "soccer", "sportswear", "mbapp", "足球", "运动品牌", "昂跑"],
       en: "Beyond the Run — a marketing development plan (academic) for On's move from running into football after signing Mbappé. She used Ansoff and brand-extension theory, visited On's Regent Street flagship, mapped the gap in a Venn diagram, and designed a mixed-methods study (40+ UK Gen Z questionnaire + industry interviews, planned for early 2027). Insight: a star's equity is borrowed, not owned — credibility must be earned from the pitch up.",
       zh: "Beyond the Run——On 签下姆巴佩、从跑步进军足球的营销发展计划（课程项目）。她运用安索夫矩阵与品牌延伸理论，实地考察 On 摄政街旗舰店，用韦恩图定位空白，并设计了混合研究方法（40+ 份英国 Z 世代问卷＋行业访谈，计划 2027 年初开展）。洞察：明星的品牌资产是借来的，信任必须从球场赢得。",
+    },
+    {
+      boost: 2,  // names a specific project / employer → beats generic matches
+      keys: ["ualcssa", "cssa", "president", "student association", "society", "leadership", "event", "partnership", "sponsor", "if you are the one", "学联", "主席", "活动", "赞助", "合作", "领导", "非诚勿扰"],
+      en: "As President of the UAL Chinese Students & Scholars Association (since Feb 2025), she built brand partnerships from scratch with ZUCZUG, JNBY, Bodega Urban Market, London Square and HungryPanda, led 4 cross-functional teams to deliver 17 large-scale events on schedule, and ran two editions of the 'If You Are the One' dating show — 100M+ impressions and No. 41 on Douyin's trending list ✨",
+      zh: "她自 2025 年 2 月起担任伦艺中国学联主席：从零谈下 ZUCZUG、JNBY、Bodega Urban Market、London Square、熊猫外卖等品牌合作，带领 4 个跨职能团队落地 17 场大型活动、全部按期完成，并策划了两届「非诚勿扰」——全网亿级曝光、抖音热搜第 41 位 ✨",
+    },
+    {
+      boost: 2,  // names a specific project / employer → beats generic matches
+      keys: ["trip.com", "tripcom", "chengyuan", "consulting", "consultant", "art healing", "携程", "承源", "咨询", "艺术疗愈"],
+      en: "At Shanghai Chengyuan Consulting (remote intern consultant, Jul–Dec 2025) she worked on Trip.com's 'Art Healing Journey' proposal: 80+ in-depth interviews and data from 300+ consumers pinpointed two core segments — high-pressure professionals and families with children — then 5+ competitors assessed and 3 rounds of iteration with the client. The final proposal was adopted by the client ✨",
+      zh: "她在上海承源咨询担任实习咨询顾问（远程，2025.07–12），负责携程「艺术疗愈之旅」战略提案：通过 80+ 深度访谈与 300+ 消费者数据锁定高压职场人与亲子家庭两类核心客群，评估 5+ 竞品并与客户 3 轮迭代，最终提案获客户采纳 ✨",
+    },
+    {
+      boost: 2,  // names a specific project / employer → beats generic matches
+      keys: ["reiss", "retail", "sales associate", "store", "visual merchandising", "零售", "门店", "销售顾问", "陈列"],
+      en: "Since Oct 2025 she's been a Sales Associate at Reiss in London — cross-cultural styling advice, supporting the VM team on seasonal launches and window displays, and feeding customer fitting feedback and sell-through data back to VM and the store manager. Frontline luxury-retail insight ✨",
+      zh: "她自 2025 年 10 月起在伦敦 Reiss 担任销售顾问——为多国籍顾客提供搭配建议，配合 VM 团队完成季节上新与橱窗陈列，并把顾客试穿反馈与动销数据同步给 VM 与店长。一线高端零售洞察 ✨",
+    },
+    {
+      keys: ["education", "university", "degree", "study", "studies", "studying", "graduat", "course", "module", "学校", "大学", "学历", "毕业", "专业", "课程", "读书"],
+      en: "She's studying BA Fashion Marketing and Content Creation at the University of the Arts London (Sep 2024 – Jun 2027). Core modules include Brand Marketing, International Marketing Strategy, Digital Marketing, Consumer Behaviour & Data Analytics, with live projects on Loewe, Clarins, On and Fenty Beauty ✨",
+      zh: "她就读于伦敦艺术大学时尚营销与内容创作本科（2024.09–2027.06），核心课程包括品牌营销、国际营销策略、数字营销、消费者行为与数据分析，并以 Loewe、Clarins、On、Fenty Beauty 等品牌做过实战项目 ✨",
+    },
+    {
+      keys: ["cv", "resume", "résumé", "download", "certificate", "certification", "recommendation", "简历", "下载", "证书", "推荐信", "认证"],
+      en: "You can grab her CV with the 'Download CV' button (English CV on this page). Recognition: a recommendation letter from the Landor (WPP) China GM, an internship certificate from Nanjing Dahui Group, plus Google Analytics and Adobe Photoshop Visual Design certifications ✨",
+      zh: "点击页面上的「下载简历」即可获取她的中文简历。另有：朗涛（WPP）中国区总经理推荐信、南京大惠企业集团市场部实习证明，以及谷歌分析认证与 Adobe Photoshop 视觉设计认证 ✨",
     },
     {
       keys: ["skill", "tool", "tableau", "power bi", "sql", "excel", "data", "技能", "工具", "数据", "软件"],
@@ -121,8 +153,8 @@
     },
     {
       keys: ["good fit", "fit for", "suitable", "right fit", "right person", "适合", "合适", "胜任", "对口"],
-      en: "Strong fit for consumer / marketing / brand-strategy roles ✨ real consulting at Landor (WPP) with an adopted UnionPay audit, end-to-end consumer-insight work (Clarins: a 69-respondent study → funnel), trend forecasting, and data + AI fluency. Want me to point you to the most relevant project?",
-      zh: "面向消费者／市场／品牌策略类岗位，她非常契合 ✨ 朗涛 Landor（WPP）真实咨询（银联审计被采纳）、端到端消费者洞察（Clarins：69 人调研→漏斗）、趋势预测，以及数据＋AI 能力。需要我推荐最相关的项目吗？",
+      en: "Strong fit for consumer / marketing / brand-strategy roles ✨ real consulting at Landor (WPP) with an adopted UnionPay audit, a client-adopted Trip.com proposal (80+ interviews), end-to-end consumer-insight work (Clarins: a 69-respondent study → funnel), luxury and sportswear strategy (LOEWE 棲 Qī, On), trend forecasting, and data + AI fluency. Want me to point you to the most relevant project?",
+      zh: "面向消费者／市场／品牌策略类岗位，她非常契合 ✨ 朗涛 Landor（WPP）真实咨询（银联审计被采纳）、携程提案获客户采纳（80+ 深度访谈）、端到端消费者洞察（Clarins：69 人调研→漏斗）、奢侈品与运动品牌策略（LOEWE 棲 Qī、On）、趋势预测，以及数据＋AI 能力。需要我推荐最相关的项目吗？",
     },
     {
       keys: ["interest", "hobby", "hobbies", "cook", "cooking", "food", "cuisine", "kitchen", "outside work", "for fun", "passion", "兴趣", "爱好", "做饭", "烹饪", "美食", "下厨", "厨", "生活热爱"],
@@ -136,8 +168,8 @@
     },
     {
       keys: ["who", "about", "introduce", "tell me about", "是谁", "介绍", "关于", "简介", "背景"],
-      en: "Yuchen Gao (高语辰) is a bilingual brand strategist — a UAL Fashion Marketing student (graduating 2027) who turns cultural insight into commercial strategy across beauty, luxury, travel and lifestyle, bridging China and the West ✨",
-      zh: "高语辰是一名中英双语品牌策略人——伦艺时尚营销在读（2027 毕业），擅长把文化洞察转化为商业策略，横跨美妆、奢侈品、旅行与生活方式，连接中西市场 ✨",
+      en: "Yuchen Gao (高语辰) is a bilingual brand strategist — a UAL Fashion Marketing & Content Creation student (graduating 2027) with commercial training across China and the UK — ex-Landor (WPP) strategy intern, UALCSSA President — who turns cultural insight into commercial strategy across beauty, luxury, travel and lifestyle ✨",
+      zh: "高语辰是一名中英双语品牌策略人——伦艺时尚营销与内容创作在读（2027 毕业），在中英两地完成商业训练——前朗涛（WPP）策略实习生、伦艺学联主席——擅长把文化洞察转化为商业策略，横跨美妆、奢侈品、旅行与生活方式 ✨",
     },
   ];
 
@@ -147,6 +179,7 @@
     for (const item of LOCAL_QA) {
       let score = 0;
       for (const k of item.keys) if (q.indexOf(k.toLowerCase()) !== -1) score++;
+      score *= item.boost || 1;
       if (score > bestScore) { bestScore = score; best = item; }
     }
     return best ? (best[lang] || best.en) : null;
