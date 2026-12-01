@@ -67,7 +67,8 @@
 
       <div class="hero__center container">
         <!-- Alt headline: replace with "Portfolio" if preferred -->
-        <h1 class="hero__title reveal" data-i18n="hero.name">高语辰.</h1>
+        <!-- Name peek: hover (or tap) the name and a small polaroid of Yuchen follows the cursor -->
+        <h1 class="hero__title reveal"><span class="hero__name" id="heroName"><span data-i18n="hero.name">高语辰</span><span class="hero__dot">.</span></span><span class="hero__hint" aria-hidden="true" data-i18n="hero.hint">打个招呼</span></h1>
         <!-- <h1 class="hero__title reveal">Portfolio</h1> -->
         <p class="hero__positioning reveal" data-i18n="hero.positioning">
           Bilingual brand strategist — turning cultural insight into commercial strategy.
@@ -335,6 +336,12 @@
     <div class="doc-viewer__body"><img id="docViewerImg" alt="" /></div>
     <p class="doc-viewer__note" id="docViewerNote"></p>
   </dialog>
+
+  <!-- polaroid that follows the cursor over the hero name -->
+  <div class="name-peek" id="namePeek" aria-hidden="true">
+    <img src="assets/portrait-peek.jpg" alt="" width="360" height="450" />
+    <span data-i18n="hero.peek">嗨，我是高语辰</span>
+  </div>
 
   <script src="script.js"></script>
 

@@ -11,7 +11,7 @@ const I18N = {
     "nav.about": "About", "nav.work": "Work", "nav.experience": "Experience",
     "nav.skills": "Skills", "nav.contact": "Contact",
 
-    "hero.name": "Yuchen Gao.",
+    "hero.name": "Yuchen Gao", "hero.hint": "say hi", "hero.peek": "hi, I'm Mia",
     "hero.positioning": "Bilingual brand strategist — turning cultural insight into commercial strategy.",
     "hero.viewWork": "View work", "hero.downloadCV": "Download CV",
     "hero.metaPortfolio": "Portfolio — 2026",
@@ -74,7 +74,7 @@ const I18N = {
     "nav.about": "关于", "nav.work": "作品", "nav.experience": "经历",
     "nav.skills": "技能", "nav.contact": "联系",
 
-    "hero.name": "高语辰.",
+    "hero.name": "高语辰", "hero.hint": "打个招呼", "hero.peek": "嗨，我是高语辰",
     "hero.positioning": "双语品牌策略师 —— 将文化洞察转化为商业策略。",
     "hero.viewWork": "查看作品", "hero.downloadCV": "下载简历",
     "hero.metaPortfolio": "作品集 — 2026",
@@ -576,4 +576,34 @@ const DOCS = {
   document.getElementById("docViewerClose").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });   // click on backdrop
   dlg.addEventListener("close", () => { if (opener) opener.focus(); });
+})();
+
+/* ---------- 11 · NAME PEEK (hover the hero name → a polaroid follows the cursor) ---------- */
+(() => {
+  const name = document.getElementById("heroName");
+  const peek = document.getElementById("namePeek");
+  if (!name || !peek) return;
+  let x = 0, y = 0, cx = 0, cy = 0, raf = null, hideTimer = null;
+  const ease = matchMedia("(prefers-reduced-motion: reduce)").matches ? 1 : 0.18;
+  function place(){ peek.style.left = cx + "px"; peek.style.top = cy + "px"; }
+  function loop(){
+    cx += (x - cx) * ease; cy += (y - cy) * ease; place();
+    raf = peek.classList.contains("is-on") ? requestAnimationFrame(loop) : null;
+  }
+  function show(e){
+    clearTimeout(hideTimer);
+    x = cx = e.clientX; y = cy = e.clientY; place();
+    peek.classList.add("is-on");
+    if (!raf) raf = requestAnimationFrame(loop);
+  }
+  function hide(){ peek.classList.remove("is-on"); }
+  name.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") show(e); });
+  name.addEventListener("pointermove",  e => { x = e.clientX; y = e.clientY; });
+  name.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") hide(); });
+  // touch: a tap shows the polaroid for a moment
+  name.addEventListener("pointerdown", e => {
+    if (e.pointerType === "mouse") return;
+    show(e); hideTimer = setTimeout(hide, 1800);
+  });
+  addEventListener("scroll", hide, { passive: true });
 })();
