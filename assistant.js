@@ -60,9 +60,9 @@
       zh: "要看哪个方面哦 ✨ 论分析与研究，是 Clarins 策略（真实 69 人调研＋完整 TOFU/MOFU/BOFU 漏斗）和她在朗涛 Landor（WPP）的竞品审计（定量差距分析＋热力图）；论前瞻预测，是《中式生活美学》2035 趋势预测（STEPIC）；论创意创新，是 LOEWE 棲 Qī 系列概念；论研究设计，是 Beyond the Run（On 进军足球）；论真实影响，是朗涛——她的审计被客户采纳进 2026 品牌策略。你更看重哪个方面呢？",
     },
     {
-      keys: ["available", "availab", "hire", "hiring", "join", "start date", "looking for a", "找工作", "在找", "工作吗", "入职", "可入职", "什么时候", "求职", "机会", "招"],
-      en: "Yes — she's open to brand-strategy, consumer-insight and marketing roles, available from 23 June. Easiest way to reach her: gaoyuchen2022uk@163.com or yuchengao22@gmail.com ✨",
-      zh: "在的～她正在寻找品牌策略、消费者洞察与市场营销相关的机会，最早 6 月 23 日可入职。联系方式：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com（微信：yuchen_L2827）✨",
+      keys: ["available", "availab", "hire", "hiring", "join", "looking for a", "找工作", "在找", "工作吗", "入职", "可入职", "什么时候", "求职", "机会", "招"],
+      en: "Yes — she's available for work and open to brand-strategy, consumer-insight and marketing roles. Easiest way to reach her: gaoyuchen2022uk@163.com or yuchengao22@gmail.com ✨",
+      zh: "在的～她目前可以开始新工作，正在寻找品牌策略、消费者洞察与市场营销相关的机会。联系方式：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com（微信：yuchen_L2827）✨",
     },
     {
       keys: ["what can she do", "what does she do", "capab", "good at", "strength", "specialis", "specializ", "能做什么", "会做什么", "能力", "擅长", "技能", "会什么", "能干"],
@@ -76,8 +76,8 @@
     },
     {
       keys: ["contact", "reach", "email", "e-mail", "wechat", "phone", "get in touch", "联系", "邮箱", "邮件", "微信", "电话", "怎么找", "怎么联系"],
-      en: "Easiest is email: gaoyuchen2022uk@163.com or yuchengao22@gmail.com. She's available from 23 June ✨",
-      zh: "最方便是邮箱：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com；也可微信 yuchen_L2827 / 电话 +86 158 9597 2827。最早 6 月 23 日可入职 ✨",
+      en: "Easiest is email: gaoyuchen2022uk@163.com or yuchengao22@gmail.com. She's available for work ✨",
+      zh: "最方便是邮箱：gaoyuchen2022uk@163.com 或 yuchengao22@gmail.com；也可微信 yuchen_L2827 / 电话 +86 158 9597 2827。她目前可以开始新工作 ✨",
     },
     {
       keys: ["experience", "intern", "landor", "wpp", "unionpay", "huawei", "career", "经历", "实习", "工作经历", "履历", "朗涛", "银联", "华为"],
@@ -170,8 +170,8 @@
     },
     {
       keys: ["what role", "what roles", "what kind", "what position", "what job", "role type", "career direction", "open to", "open-minded", "what is she after", "what is she looking for", "求职方向", "找什么", "什么岗位", "岗位方向", "职位类型", "想找什么", "方向", "开放"],
-      en: "She's open-minded and flexible about role type — happy to explore and adapt to the right fit ✨ Core directions: brand strategy, consumer insight, content & marketing, and increasingly AI-enabled roles (AI-assisted marketing, conversational-AI / agent design). For that AI / strategic-thinking / conversation-design / needs-insight side, see her finance AI agents at ygfinanceai.fun. Available from 23 June.",
-      zh: "她对岗位类型很开放、也愿意尝试和适配——只要合适都乐意去试 ✨ 核心方向：品牌策略、消费者洞察、内容与市场营销，以及越来越多的 AI 相关岗位（AI 辅助营销、对话式 AI／智能体设计）。想看她在 AI／战略思考／对话设计／需求洞察方面的作品，可以看她的金融 AI 智能体：ygfinanceai.fun。最早 6 月 23 日可入职。",
+      en: "She's open-minded and flexible about role type — happy to explore and adapt to the right fit ✨ Core directions: brand strategy, consumer insight, content & marketing, and increasingly AI-enabled roles (AI-assisted marketing, conversational-AI / agent design). For that AI / strategic-thinking / conversation-design / needs-insight side, see her finance AI agents at ygfinanceai.fun. She's available for work.",
+      zh: "她对岗位类型很开放、也愿意尝试和适配——只要合适都乐意去试 ✨ 核心方向：品牌策略、消费者洞察、内容与市场营销，以及越来越多的 AI 相关岗位（AI 辅助营销、对话式 AI／智能体设计）。想看她在 AI／战略思考／对话设计／需求洞察方面的作品，可以看她的金融 AI 智能体：ygfinanceai.fun。她目前可以开始新工作。",
     },
     {
       keys: ["who", "about", "introduce", "tell me about", "是谁", "介绍", "关于", "简介", "背景"],
