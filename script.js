@@ -31,11 +31,11 @@ const I18N = {
     "strengths.p1.proof": "69-respondent survey; structured competitor database + 2 heatmaps; netnography across RED / Threads / TikTok; Tableau & Power BI.",
     "strengths.p2.title": "Brand Strategy", "strengths.p2.body": "Positioning, competitive audit, campaign architecture and funnel design.",
     "strengths.p2.proof": "Landor payments audit adopted into a client's 2026 brand strategy.",
-    "strengths.p3.title": "Content & Culture", "strengths.p3.body": "Trend forecasting, content and IP creative.",
+    "strengths.p3.title": "Content & Culture", "strengths.p3.body": "Trend forecasting, content and creative concepts.",
     "strengths.p3.proof": "STEPIC trend forecast; LOEWE 棲 Qī collection concept.",
     "strengths.p4.title": "AI & Intelligent Marketing",
-    "strengths.p4.body": "Practical, hands-on command of AI tools (Claude, ChatGPT) to accelerate research, synthesis and reporting — plus a working grasp of AI-driven, intelligent-terminal marketing: smart-channel content and multi-platform KOL distribution.",
-    "strengths.p4.proof": "AI-accelerated audits at Landor (WPP); multi-platform KOL marketing on Douyin / Kuaishou / RED.",
+    "strengths.p4.body": "Practical, hands-on command of AI tools (Claude, ChatGPT) and vibe coding to accelerate research, synthesis and reporting — plus a working grasp of AI-driven, intelligent-terminal marketing: smart-channel content and multi-platform KOL distribution.",
+    "strengths.p4.proof": "AI-accelerated audits at Landor (WPP); this site and its AI assistant, vibe-coded; multi-platform KOL work on Douyin / Kuaishou / WeChat Channels.",
 
     "work.title": "Selected Work", "work.count": "4 projects",
 
@@ -94,11 +94,11 @@ const I18N = {
     "strengths.p1.proof": "69份问卷；结构化竞品数据库＋2份热力图；横跨小红书 / Threads / TikTok 的网络民族志；Tableau 与 Power BI。",
     "strengths.p2.title": "品牌策略", "strengths.p2.body": "定位、竞品审计、传播架构与漏斗设计。",
     "strengths.p2.proof": "Landor 支付行业审计被客户纳入2026品牌策略。",
-    "strengths.p3.title": "内容与文化", "strengths.p3.body": "趋势预测、内容与IP创意。",
+    "strengths.p3.title": "内容与文化", "strengths.p3.body": "趋势预测、内容与创意概念。",
     "strengths.p3.proof": "STEPIC 趋势预测；LOEWE 棲 Qī 系列概念。",
     "strengths.p4.title": "AI 与智能营销",
-    "strengths.p4.body": "扎实的 AI 工具实战能力（Claude、ChatGPT），用于加速研究、整合与报告产出；并理解与实践 AI 驱动的智能终端营销——智能渠道内容与多平台达人分发。",
-    "strengths.p4.proof": "Landor（WPP）AI 加速竞品审计；抖音 / 快手 / 小红书多平台达人营销。",
+    "strengths.p4.body": "扎实的 AI 工具与 vibe coding 实战能力（Claude、ChatGPT），用于加速研究、整合与报告产出；并理解与实践 AI 驱动的智能终端营销——智能渠道内容与多平台达人分发。",
+    "strengths.p4.proof": "Landor（WPP）AI 加速竞品审计；本网站及其 AI 助手均为 vibe coding 自建；抖音 / 快手 / 视频号多平台达人合作。",
 
     "work.title": "精选作品", "work.count": "4 个项目",
 

@@ -66,8 +66,8 @@
     },
     {
       keys: ["what can she do", "what does she do", "capab", "good at", "strength", "specialis", "specializ", "能做什么", "会做什么", "能力", "擅长", "技能", "会什么", "能干"],
-      en: "She turns consumer & cultural insight into commercial strategy, across four areas ✨ Insight, Research & Data (surveys, netnography, Tableau/Power BI/SQL); Brand Strategy (positioning, competitive audit, funnels); Content & Culture (trend forecasting, creative concepts like LOEWE 棲 Qī); and AI & Intelligent Marketing (Claude/ChatGPT-accelerated research, multi-platform KOL). Bilingual EN/中文, bridging China and the West.",
-      zh: "她把消费者与文化洞察转化为商业策略，主要四个方面 ✨ 洞察·研究·数据（问卷、网络民族志、Tableau/Power BI/SQL）；品牌策略（定位、竞品审计、漏斗）；内容与文化（趋势预测、LOEWE 棲 Qī 等创意概念）；AI 与智能营销（Claude/ChatGPT 加速研究、多平台达人）。中英双语，连接中西市场。",
+      en: "She turns consumer & cultural insight into commercial strategy, across four areas ✨ Insight, Research & Data (surveys, netnography, Tableau/Power BI/SQL); Brand Strategy (positioning, competitive audit, funnels); Content & Culture (trend forecasting, creative concepts like LOEWE 棲 Qī); and AI & Intelligent Marketing (vibe coding, Claude/ChatGPT-accelerated research, multi-platform KOL). Bilingual EN/中文, bridging China and the West.",
+      zh: "她把消费者与文化洞察转化为商业策略，主要四个方面 ✨ 洞察·研究·数据（问卷、网络民族志、Tableau/Power BI/SQL）；品牌策略（定位、竞品审计、漏斗）；内容与文化（趋势预测、LOEWE 棲 Qī 等创意概念）；AI 与智能营销（vibe coding、Claude/ChatGPT 加速研究、多平台达人）。中英双语，连接中西市场。",
     },
     {
       keys: ["chinese", "english", "mandarin", "language", "bilingual", "speak", "中文", "英文", "英语", "双语", "语言", "会说"],
@@ -148,9 +148,15 @@
       zh: "技能涵盖业务与战略（竞品分析、消费者洞察、战略报告）、数据工具（Excel 透视表/查找、Power BI、Tableau、SQL）、设计（PowerPoint、Photoshop、Canva）、AI（vibe coding、AI 智能体、Claude、ChatGPT）、证书（Google Analytics、Adobe Photoshop）与语言（英语流利＋中文母语）。",
     },
     {
+      boost: 2,  // questions about this website itself
+      keys: ["who built", "who made", "who designed", "this site", "this website", "built this", "made this", "vibe cod", "网站是谁", "这个网站", "谁做的", "谁搭的"],
+      en: "She did ✨ Yuchen vibe-coded this whole bilingual site herself — the design, the EN / 中 switch, the project slide viewers, the document viewer and me, her assistant — by directing AI coding tools like Claude. It's part of her hands-on AI side, alongside her Finance AI Agents at ygfinanceai.fun.",
+      zh: "是她自己做的 ✨ 这个双语网站由高语辰亲自 vibe coding 完成——设计、中英切换、项目幻灯片查看器、证书查看器，还有我这个小助手——都是她指挥 Claude 等 AI 编程工具搭出来的。这也是她 AI 实战能力的一部分，另外还有她的金融 AI 智能体：ygfinanceai.fun。",
+    },
+    {
       keys: ["ai agent", "ai tool", "use ai", "uses ai", "using ai", "know ai", "ai skill", "artificial intelligence", "automation", "claude", "chatgpt", "gpt", "nation ai", "ygfinanceai", "用ai", "会用ai", "智能体", "人工智能", "ai 工具", "ai工具", "ai代理"],
-      en: "Yes — she uses AI daily (Claude, ChatGPT) to speed up research, synthesis and reporting, and she's built her own conversational Finance AI Agents (Supplier Payment Inquiry + Internal Expense Reimbursement) — knowledge organisation, conversation-flow design, a KPI framework, and UAT testing. Try them at ygfinanceai.fun ✨",
-      zh: "会的——她每天用 AI（Claude、ChatGPT）加速研究、整合与报告，还自己搭建了对话式金融 AI 智能体（供应商付款查询＋内部费用报销）：涵盖知识梳理、对话流程设计、KPI 框架与 UAT 测试。可在 ygfinanceai.fun 体验 ✨",
+      en: "Yes — she uses AI daily (Claude, ChatGPT) to speed up research, synthesis and reporting, she vibe-coded this whole bilingual site (and me!) with AI coding tools, and she's built her own conversational Finance AI Agents (Supplier Payment Inquiry + Internal Expense Reimbursement) — knowledge organisation, conversation-flow design, a KPI framework, and UAT testing. Try them at ygfinanceai.fun ✨",
+      zh: "会的——她每天用 AI（Claude、ChatGPT）加速研究、整合与报告，这个双语网站（包括我）也是她用 AI 编程工具 vibe coding 搭出来的，还自己搭建了对话式金融 AI 智能体（供应商付款查询＋内部费用报销）：涵盖知识梳理、对话流程设计、KPI 框架与 UAT 测试。可在 ygfinanceai.fun 体验 ✨",
     },
     {
       keys: ["good fit", "fit for", "suitable", "right fit", "right person", "适合", "合适", "胜任", "对口"],
